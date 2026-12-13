@@ -111,12 +111,22 @@
         <article class="product tool" id="ghost-hand">
           <div class="copy">
             <h2>Ghost Hand</h2>
-            <p class="credit">Personal project · Python, MediaPipe and Windows</p>
-            <p>I built a Windows tray app that turns hand gestures into cursor movements and media controls. A live preview shows how the app interprets each gesture.</p>
-            <p>To test the controls without a camera, I added a synthetic hand that feeds the same tracking data into the classifier.</p>
+            <p class="credit">Windows app · Python, MediaPipe and PySide6</p>
+            <p>I built Ghost Hand to control Windows with hand gestures. Point to move the cursor, pinch to click, or turn your wrist like a dial to adjust Spotify’s volume without changing the rest of your audio.</p>
+            <p>Closing your fingers can pull the pointer off a small target. I freeze it as the pinch begins and use separate thresholds for pressing and releasing so a slight tremor won’t trigger a second click.</p>
+            <details>
+              <summary>How I recognise gestures</summary>
+              <p>MediaPipe tracks 21 points on each hand. I use the distances between them to score poses, then check that a pose holds across several frames before acting on it. Practice mode shows what would happen without sending commands to Windows.</p>
+            </details>
             <div class="links"><a href="https://github.com/zvanderburgt/ghost-hand">Ghost Hand on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
           </div>
-          <figure><img src="assets/ghost.webp" width="538" height="510" alt="Illustration of the hand landmarks used for gesture tracking."></figure>
+          <figure class="gesture-demo">
+            <video controls playsinline muted preload="none" width="480" height="270"
+              poster="assets/ghost-hand.webp" src="assets/ghost-hand.mp4" aria-label="Ghost Hand gesture demo" aria-describedby="gesture-caption">
+              <a href="assets/ghost-hand.mp4">Watch the Ghost Hand demo</a>
+            </video>
+            <figcaption id="gesture-caption">A simulated hand in practice mode. A V sign toggles playback, a thumb pointing left skips back a track, and a raised index finger mutes audio.</figcaption>
+          </figure>
         </article>
         <article class="product tool" id="monitor-match">
           <div class="copy">
@@ -178,7 +188,7 @@
             <a href="https://github.com/zvanderburgt">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
           </address>
         </div>
-        <img class="portrait" src="assets/zach-studio.webp" width="720" height="900" loading="lazy" alt="Portrait of Zachary VanderBurgt">
+        <img class="portrait" src="assets/zach-portrait.webp" width="672" height="840" loading="lazy" alt="Portrait of Zachary VanderBurgt">
       </div>
       <div class="end"><span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Elmira, Ontario</span><a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a></div>
     </div>

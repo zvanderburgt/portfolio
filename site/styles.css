@@ -105,6 +105,10 @@ h2 { font-size:clamp(2.375rem,4.8vw,4.5rem); }
 .return { display:inline-block; margin-top:32px; text-decoration:underline; text-underline-offset:4px; }
 .tool figure { background:radial-gradient(ellipse,#28201b,#100f0e); }
 .tool figure img { width:72%; transform:skewY(-7deg); }
+.tool .gesture-demo { aspect-ratio:auto; background:var(--ink); color:var(--paper); }
+.gesture-demo video { display:block; width:100%; height:auto; }
+.gesture-demo video:focus-visible { outline-color:var(--ember); outline-offset:-4px; }
+.gesture-demo figcaption { padding:16px 20px; font-size:.9375rem; line-height:1.5; }
 .copy { display:grid; min-width:0; gap:16px; }
 .copy h2 { font-size:clamp(2rem,3.4vw,3.125rem); }
 .credit { color:var(--ash); font-size:.9375rem; line-height:1.5; }

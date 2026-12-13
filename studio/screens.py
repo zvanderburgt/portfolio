@@ -15,7 +15,7 @@ shadow=shadow.filter(ImageFilter.GaussianBlur(29));shadow.alpha_composite(comput
 pts=ast.literal_eval(next(l[7:] for l in (source/'final.log').read_text().splitlines() if l.startswith('SCREEN ')))
 x,y=pts[0];w=pts[1][0]-x;h=pts[2][1]-y;skew=pts[1][1]-y
 print('plate',x,y,w,h,skew)
-for mode in ['orbit','lax','bread']:
+for mode in ['orbit','lax','bread','ghost','monitor']:
  ink=Image.new('L',(1200,920));d=ImageDraw.Draw(ink);rnd=random.Random(33)
  for i in range(105):
   a=rnd.randrange(102,1098);b=rnd.randrange(109,811);r=rnd.choice([2,3,4]);d.rectangle((a-r,b-r,a+r,b+r),rnd.randrange(76,244))
@@ -47,6 +47,22 @@ for mode in ['orbit','lax','bread']:
    for i,row in enumerate(rows):
     for j,c in enumerate(row):
      if c=='#':d.rectangle((400+25*j,166+i*25,424+25*j,190+i*25),255)
+  elif mode=='ghost':
+   # Landmark-style open hand, an illustration rather than camera output.
+   wrist=(609,480)
+   paths=[[(489,396),(441,338),(396,308)],[(517,350),(475,221),(458,168)],[(578,326),(575,194),(572,130)],[(645,330),(680,207),(693,158)],[(709,359),(754,261),(773,225)]]
+   d.line([wrist]+[p[0] for p in paths]+[wrist],255,12)
+   for path in paths:
+    d.line(path,255,12)
+    for px,py in path:d.ellipse((px-15,py-15,px+15,py+15),255)
+  elif mode=='monitor':
+   for left,right in [(267,575),(625,933)]:
+    d.rounded_rectangle((left,174,right,401),23,outline=255,width=15)
+    mid=(left+right)//2
+    d.line((mid,401,mid,459),255,13)
+    d.line((mid-68,459,mid+68,459),255,13)
+    for i,shade in enumerate((84,167,255)):
+     d.rectangle((left+39+i*78,247,left+98+i*78,327),shade)
   else:
    # field markings and a ball in motion
    for i in range(3):
@@ -54,8 +70,9 @@ for mode in ['orbit','lax','bread']:
    d.ellipse((487,147,838,498),0,255,18)
    d.arc((540,203,790,453),194,274,255,15)
    for i in range(11):d.line((747-i*21,462+i*2,824-i*14,388+i*9),181,6)
-  f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf',149 if mode=='bread' else 177)
-  d.text((600,630),'BREADCRUMB' if mode=='bread' else 'LAXDB',font=f,anchor='mm',fill=255)
+  title,size={'bread':('BREADCRUMB',149),'lax':('LAXDB',177),'ghost':('GHOST HAND',145),'monitor':('MONITOR MATCH',120)}[mode]
+  f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf',size)
+  d.text((600,630),title,font=f,anchor='mm',fill=255)
   d.text((600,765),'[ VIEW PROJECT ]',font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf',46),anchor='mm',fill=230)
  bloom=ink.filter(ImageFilter.GaussianBlur(10));a=ImageChops.add(ink.point(lambda t:t*.82),bloom.point(lambda t:t*.78))
  a=ImageChops.add(a,ink.filter(ImageFilter.GaussianBlur(32)).point(lambda t:t*.54))

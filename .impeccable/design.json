@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T22:12:44Z",
+  "generatedAt": "2026-12-13T00:19:26Z",
   "title": "Design System: Zachary VanderBurgt Portfolio",
   "extensions": {
     "colorMeta": {
@@ -152,15 +152,15 @@
       "kind": "custom",
       "description": "A full-width ruled section on chalk paper; every band starts with the same top rule.",
       "html": "<section class=\"ds-band\"><h2>When the signal drops</h2><p>A driver can lose reception halfway through a delivery. The app validates and saves the signature, photos and piece counts on the phone before it makes a network request.</p></section>",
-      "css": ".ds-band{border-top:1px solid var(--rule);background:var(--chalk);padding:clamp(2rem,3vw,3rem) clamp(1rem,5vw,5rem);color:var(--ink)}.ds-band h2{margin:0 0 clamp(1.5rem,2.5vw,2.25rem);font:600 clamp(2.6rem,4.9vw,4.3rem)/1.02 \"Bricolage Grotesque\",sans-serif;letter-spacing:-.04em;text-wrap:balance}.ds-band p{max-width:68ch;margin:0;font:400 clamp(1.0625rem,1rem + .2vw,1.1875rem)/1.46 \"Source Sans 3\",sans-serif;text-wrap:pretty}"
+      "css": ".ds-band{border-top:1px solid var(--rule);background:var(--chalk);padding:clamp(2rem,3vw,3rem) clamp(1rem,5vw,5rem);color:var(--ink)}.ds-band h2{margin:0 0 clamp(1.5rem,2.5vw,2.25rem);font:600 clamp(2.6rem,4.9vw,4.3rem)/1.02 \"Bricolage Grotesque\",sans-serif;letter-spacing:-.04em;text-wrap:balance}.ds-band p{max-width:68ch;margin:0;font:400 clamp(1.0625rem,1rem + .2vw,1.1875rem)/1.46 \"Source Sans 3\",sans-serif;text-wrap:pretty}@media (max-width:62rem){.ds-band{padding-inline:4vw}}@media (max-width:48rem){.ds-band{padding:1.75rem max(1rem,5vw)}.ds-band h2{font-size:clamp(2rem,8.9vw,3.25rem);margin-bottom:1.2rem}}"
     },
     {
       "name": "Evidence figure",
       "kind": "card",
       "refersTo": "figure-caption",
       "description": "A real capture with a numbered caption; the whole frame opens the full screenshot.",
-      "html": "<figure class=\"ds-figure\"><div class=\"ds-figure-shot\" role=\"img\" aria-label=\"Product capture placeholder\">capture</div><figcaption><span><strong>Fig. 1</strong> Breadcrumb, in-store list</span><a href=\"#capture\">Full screenshot</a></figcaption></figure>",
-      "css": ".ds-figure{position:relative;margin:0;font:400 .95rem/1.35 \"Source Sans 3\",sans-serif;color:var(--muted)}.ds-figure-shot{display:grid;place-items:center;aspect-ratio:780/1120;border:1px solid var(--rule);background:var(--chalk);color:var(--muted);font-size:.95rem}.ds-figure:hover .ds-figure-shot{border-color:var(--blue)}.ds-figure figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem .5rem;margin-top:.65rem}.ds-figure figcaption strong{color:var(--blue);margin-right:.4em}.ds-figure figcaption a{color:var(--blue);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;position:relative}.ds-figure figcaption a::after{content:\"\";position:absolute;inset:0;cursor:zoom-in}.ds-figure figcaption a:hover{color:var(--ink);text-decoration-thickness:2px}.ds-figure figcaption a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}"
+      "html": "<figure class=\"ds-figure\"><div class=\"ds-figure-shot\" role=\"img\" aria-label=\"Product capture placeholder\">capture</div><figcaption><span><strong>Fig. 1</strong> Breadcrumb, in-store list</span><a href=\"#capture\">Full Breadcrumb screenshot</a></figcaption></figure>",
+      "css": ".ds-figure{position:relative;margin:0;font:400 .95rem/1.35 \"Source Sans 3\",sans-serif;color:var(--muted)}.ds-figure-shot{display:grid;place-items:center;aspect-ratio:780/1120;border:1px solid var(--rule);background:var(--chalk);color:var(--muted);font-size:.95rem}.ds-figure:hover .ds-figure-shot{border-color:var(--blue)}.ds-figure figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem .5rem;margin-top:.65rem}.ds-figure figcaption strong{color:var(--blue);margin-right:.4em}.ds-figure figcaption a{color:var(--blue);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.ds-figure figcaption a::after{content:\"\";position:absolute;inset:0;cursor:zoom-in}.ds-figure figcaption a:hover{color:var(--ink);text-decoration-thickness:2px}.ds-figure figcaption a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}"
     },
     {
       "name": "Inline disclosure",

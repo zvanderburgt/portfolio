@@ -1,0 +1,19 @@
+# Netlify build settings for the portfolio.
+# There is no build step: `site/` is the deployable directory and is published as-is.
+# These keys override the equivalent fields in the Netlify UI, so change the
+# publish directory here rather than in the project settings.
+
+[build]
+  publish = "site"
+  command = ""
+
+# Hashed/static assets never change under the same name; the HTML should not be cached.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

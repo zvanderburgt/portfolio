@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Zachary VanderBurgt, full-stack software developer in Elmira, Ontario. Selected work in offline delivery capture, pricing imports, grocery lists and lacrosse records.">
+  <title>Zachary VanderBurgt — Full-stack software developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to selected work</a>
+  <header class="masthead wrap">
+    <div>
+      <h1>Zachary VanderBurgt</h1>
+      <p class="role">Full-stack software developer <span>Elmira, Ontario</span></p>
+      <p class="stack">C#/.NET, React, TypeScript, SQL Server and Azure</p>
+    </div>
+    <nav aria-label="Portfolio">
+      <a class="primary" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="work" tabindex="-1" aria-label="Selected work and experience">
+    <section class="band chalk" aria-labelledby="signal">
+      <div class="wrap spread offline">
+        <div>
+          <h2 id="signal">When the signal drops</h2>
+          <article>
+            <h3>Transportation Hub</h3>
+            <p class="credit">Professional work · Gerrie Electric Wholesale · Solo developer</p>
+            <p>A driver can lose reception halfway through a delivery. I replaced a licensed forms app with a Blazor WebAssembly PWA that validates and saves the delivery on the phone before making a network request.</p>
+            <details>
+              <summary>How offline capture works</summary>
+              <p>Drivers use their existing phones to record signatures, photos and piece counts against an ERP order. If the request fails, the local copy keeps the delivery in progress intact.</p>
+            </details>
+          </article>
+          <article>
+            <h3>Breadcrumb</h3>
+            <p class="credit">Personal project · Offline-first grocery list</p>
+            <p>Breadcrumb learns your route through a store from the order you check off groceries. It gives bulk check-offs less weight so it won’t mistake clearing the list for walking the aisles.</p>
+            <div class="links">
+              <a href="https://breadcrumbapp.netlify.app">Try Breadcrumb</a>
+              <a href="https://github.com/zvanderburgt/breadcrumb">Breadcrumb source</a>
+            </div>
+            <details>
+              <summary>How optional sync works</summary>
+              <p>You can sync through a Google Sheet you own. Breadcrumb merges changes field by field and marks each deletion with a tombstone so other devices know which items you removed.</p>
+            </details>
+          </article>
+        </div>
+        <figure>
+          <img src="assets/breadcrumb-crop.webp" width="780" height="1120" fetchpriority="high" alt="Breadcrumb shopping list with cheddar, Greek yogurt and milk grouped under Dairy &amp; Eggs.">
+          <figcaption>
+            <span><strong>Fig. 1</strong> Breadcrumb, in-store list</span>
+            <a href="assets/breadcrumb.webp">Full Breadcrumb screenshot</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="record">
+      <div class="wrap">
+        <h2 id="record">What belongs in the record?</h2>
+        <div class="spread records">
+          <figure>
+            <picture>
+              <source media="(max-width: 36rem)" srcset="assets/laxdb-mobile.webp" width="780" height="1688">
+              <img src="assets/laxdb.webp" width="1440" height="900" loading="lazy" alt="LAXDB player profile for Joey Spallina.">
+            </picture>
+            <figcaption>
+              <span><strong>Fig. 2</strong> LAXDB, Joey Spallina’s player profile</span>
+              <a href="assets/laxdb.webp">Full desktop screenshot</a>
+            </figcaption>
+          </figure>
+          <div>
+            <article>
+              <h3>LAXDB</h3>
+              <p class="credit">Personal project · React, TypeScript, Postgres and Supabase</p>
+              <p>A missing stat and a zero tell different stories. I bring records from multiple lacrosse leagues and sources into one career view, leaving gaps where the sources do. LAXDB documents 25,000+ players.</p>
+              <div class="links">
+                <a href="https://laxdb.netlify.app">Explore LAXDB</a>
+                <a href="https://github.com/zvanderburgt/laxdb">LAXDB source</a>
+              </div>
+            </article>
+            <article>
+              <h3>Vendor Pricing ETL Platform</h3>
+              <p class="credit">Professional work · Gerrie Electric Wholesale · Solo developer</p>
+              <p>My platform validates prices against ERP data and lets staff preview changes before committing an import. I built configurable mappings for 10+ vendors with an ASP.NET Core API and a React interface written in TypeScript.</p>
+              <details>
+                <summary>How I handled 50,000-item files</summary>
+                <p>I passed rows to SQL Server as table-valued parameters so it could process them as a set. I also profiled slow queries and tuned them.</p>
+              </details>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band chalk" aria-labelledby="review">
+      <div class="wrap reference">
+        <h2 id="review">Workflow and applied AI</h2>
+        <div>
+          <article>
+            <h3>Enterprise ticketing</h3>
+            <p class="credit">Professional work · Gerrie Electric Wholesale · Core developer</p>
+            <p>I co-designed the data model and interface and carried the system through company-wide launch. A step engine checks whether a ticket can move to the next stage. The system supports 20+ ticket types across 4 departments and 200+ users.</p>
+          </article>
+          <article>
+            <h3>Recognition portal</h3>
+            <p class="credit">Professional work · Gerrie Electric Wholesale · Solo developer</p>
+            <p>I built two Azure OpenAI features: document extraction to prefill submissions and a writing assistant for recognition messages. A person reviews the entire submission before it’s posted.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="band" aria-labelledby="history">
+      <div class="wrap reference">
+        <h2 id="history">Experience</h2>
+        <div>
+          <h3>Gerrie Electric Wholesale</h3>
+          <dl>
+            <dt>Software Developer</dt><dd>2024–present</dd>
+            <dt>Data Quality Analyst</dt><dd>2021–2024</dd>
+          </dl>
+          <p>My work at Gerrie began with SQL Server and .NET ETL. I now build full-stack applications with C#/.NET, Blazor, React and TypeScript.</p>
+          <p><strong>Data and cloud:</strong> SQL Server, Postgres, Supabase and Azure</p>
+          <p><strong>Education:</strong> BSc Computer Science, Wilfrid Laurier University</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="band chalk" aria-labelledby="reach">
+    <div class="wrap reference">
+      <h2 id="reach">Contact</h2>
+      <div>
+        <p>I’m open to full-stack roles based in Waterloo Region or fully remote.</p>
+        <address class="links">
+          <a href="mailto:zvanderburgt@gmail.com">zvanderburgt@gmail.com</a>
+          <a href="https://www.linkedin.com/in/zachary-vanderburgt">LinkedIn</a>
+          <a href="https://github.com/zvanderburgt">GitHub</a>
+        </address>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

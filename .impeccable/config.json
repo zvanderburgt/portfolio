@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-12T22:08:56.914Z",
+        "reason": "Assistant verified in Chromium: all four flagged .band sections have 28–43.2px of top padding at seven viewport widths from 320px to 1440px. The reported flush border is a false positive."
+      }
+    ]
+  }
+}

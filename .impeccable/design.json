@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T22:12:44Z",
+  "title": "Design System: Zachary VanderBurgt Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Field Blue",
+        "canonical": "#1749b8",
+        "tonalRamp": [
+          "#00052c",
+          "#001b67",
+          "#0536a5",
+          "#295dcd",
+          "#4b82f6",
+          "#83adff",
+          "#bfd5ff",
+          "#e6effe"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#fff"
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Cool Chalk Paper",
+        "canonical": "#f5f7f9",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#252728",
+          "#444547",
+          "#646668",
+          "#87898b",
+          "#acaeb0",
+          "#d3d4d5",
+          "#edeef0"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Graphite Ink",
+        "canonical": "#202832",
+        "tonalRamp": [
+          "#050c14",
+          "#1f2731",
+          "#3d4651",
+          "#5e6773",
+          "#808a96",
+          "#a5afbc",
+          "#cfd5dc",
+          "#e9eff7"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#506175",
+        "tonalRamp": [
+          "#010b1b",
+          "#182739",
+          "#364659",
+          "#57687c",
+          "#798ba0",
+          "#9db0c6",
+          "#cbd5e2",
+          "#e5f0fd"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule Grey",
+        "canonical": "#dce2e8"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Chapter headline",
+        "purpose": "Section-opening h2; largest type on the surface."
+      },
+      "reference-heading": {
+        "displayName": "Reference headline",
+        "purpose": "Workflow, experience and contact headings; deliberately smaller."
+      },
+      "identity": {
+        "displayName": "Identity name",
+        "purpose": "The single h1 in the masthead; never the loudest line on the page."
+      },
+      "title": {
+        "displayName": "Project title",
+        "purpose": "h3 project names inside articles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose, credits and utility text; capped at 68ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Links, summaries, nav and emphasis at weight 600."
+      },
+      "credit": {
+        "displayName": "Credit line",
+        "purpose": "Ownership and stack line under a project title."
+      },
+      "caption": {
+        "displayName": "Figure caption",
+        "purpose": "Numbered caption and full-image link under captures."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "992px"
+      },
+      {
+        "name": "medium",
+        "value": "768px"
+      },
+      {
+        "name": "small",
+        "value": "576px"
+      },
+      {
+        "name": "narrow",
+        "value": "384px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary link",
+      "kind": "button",
+      "refersTo": "primary-link",
+      "description": "The single filled action; paper on field blue, graphite on hover.",
+      "html": "<a class=\"ds-primary\" href=\"#work\">Explore the work <span aria-hidden=\"true\">↓</span></a>",
+      "css": ".ds-primary{display:inline-block;padding:.68rem 1.12rem;color:var(--paper);background:var(--blue);border-radius:.3rem;font:600 1.0625rem/1.46 \"Source Sans 3\",sans-serif;text-decoration:none}.ds-primary span{margin-left:.45em}.ds-primary:hover{background:var(--ink);color:var(--paper)}.ds-primary:focus-visible{outline:3px solid var(--blue);outline-offset:4px}"
+    },
+    {
+      "name": "Masthead navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "In-page navigation that wraps; primary action first, quiet graphite links after it.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Portfolio\"><a class=\"ds-nav-primary\" href=\"#work\">Explore the work <span aria-hidden=\"true\">↓</span></a><a class=\"ds-nav-link\" href=\"#experience\">Experience</a><a class=\"ds-nav-link\" href=\"#contact\">Contact</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1.5rem;font:400 1.0625rem/1.46 \"Source Sans 3\",sans-serif}.ds-nav-primary{padding:.68rem 1.12rem;color:var(--paper);background:var(--blue);border-radius:.3rem;font-weight:600;text-decoration:none}.ds-nav-primary span{margin-left:.45em}.ds-nav-primary:hover{background:var(--ink);color:var(--paper)}.ds-nav-link{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--muted);text-underline-offset:.2em}.ds-nav-link:hover{color:var(--blue);text-decoration-thickness:2px;text-decoration-color:currentColor}.ds-nav a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}"
+    },
+    {
+      "name": "Band",
+      "kind": "custom",
+      "description": "A full-width ruled section on chalk paper; every band starts with the same top rule.",
+      "html": "<section class=\"ds-band\"><h2>When the signal drops</h2><p>A driver can lose reception halfway through a delivery. The app validates and saves the signature, photos and piece counts on the phone before it makes a network request.</p></section>",
+      "css": ".ds-band{border-top:1px solid var(--rule);background:var(--chalk);padding:clamp(2rem,3vw,3rem) clamp(1rem,5vw,5rem);color:var(--ink)}.ds-band h2{margin:0 0 clamp(1.5rem,2.5vw,2.25rem);font:600 clamp(2.6rem,4.9vw,4.3rem)/1.02 \"Bricolage Grotesque\",sans-serif;letter-spacing:-.04em;text-wrap:balance}.ds-band p{max-width:68ch;margin:0;font:400 clamp(1.0625rem,1rem + .2vw,1.1875rem)/1.46 \"Source Sans 3\",sans-serif;text-wrap:pretty}"
+    },
+    {
+      "name": "Evidence figure",
+      "kind": "card",
+      "refersTo": "figure-caption",
+      "description": "A real capture with a numbered caption; the whole frame opens the full screenshot.",
+      "html": "<figure class=\"ds-figure\"><div class=\"ds-figure-shot\" role=\"img\" aria-label=\"Product capture placeholder\">capture</div><figcaption><span><strong>Fig. 1</strong> Breadcrumb, in-store list</span><a href=\"#capture\">Full screenshot</a></figcaption></figure>",
+      "css": ".ds-figure{position:relative;margin:0;font:400 .95rem/1.35 \"Source Sans 3\",sans-serif;color:var(--muted)}.ds-figure-shot{display:grid;place-items:center;aspect-ratio:780/1120;border:1px solid var(--rule);background:var(--chalk);color:var(--muted);font-size:.95rem}.ds-figure:hover .ds-figure-shot{border-color:var(--blue)}.ds-figure figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem .5rem;margin-top:.65rem}.ds-figure figcaption strong{color:var(--blue);margin-right:.4em}.ds-figure figcaption a{color:var(--blue);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;position:relative}.ds-figure figcaption a::after{content:\"\";position:absolute;inset:0;cursor:zoom-in}.ds-figure figcaption a:hover{color:var(--ink);text-decoration-thickness:2px}.ds-figure figcaption a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}"
+    },
+    {
+      "name": "Inline disclosure",
+      "kind": "custom",
+      "refersTo": "disclosure",
+      "description": "A native details/summary that reveals implementation detail without leaving the story.",
+      "html": "<details class=\"ds-details\"><summary>How offline capture works</summary><p>Drivers record each delivery against an ERP order. The local copy keeps the delivery in progress intact if the request fails.</p></details>",
+      "css": ".ds-details{margin-top:.65rem;font:400 1.0625rem/1.46 \"Source Sans 3\",sans-serif;color:var(--ink)}.ds-details summary{width:fit-content;cursor:pointer;color:var(--blue);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.ds-details summary::marker{font-size:.78em}.ds-details summary:hover{color:var(--ink);text-decoration-thickness:2px}.ds-details summary:focus-visible{outline:3px solid var(--blue);outline-offset:4px}.ds-details p{margin:.55rem 0 0;max-width:68ch;font-weight:400}"
+    },
+    {
+      "name": "Reference list",
+      "kind": "custom",
+      "refersTo": "reference-list",
+      "description": "Ruled definition pairs for dates; labels left, tabular dates right.",
+      "html": "<dl class=\"ds-dl\"><dt>Software Developer</dt><dd>2024–present</dd><dt>Data Quality Analyst</dt><dd>2021–2024</dd></dl>",
+      "css": ".ds-dl{display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;margin:1rem 0;padding:.75rem 0;border-block:1px solid var(--rule);font:400 1.0625rem/1.46 \"Source Sans 3\",sans-serif}.ds-dl dt{color:var(--ink);font-weight:600}.ds-dl dd{margin:0;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Paired field guide",
+    "overview": "Read the work like a field guide: put related examples on an unequal spread and let a real product capture show what words alone cannot. Cool paper, graphite type and thin rules give the page the character of a reference manual. Section titles carry the visual weight; identity and navigation stay compact.\n\nThe surface is quiet on purpose. One white and one cool chalk paper tone, a single saturated field blue and hairline rules do all the separating, and every image is a capture of shipped work with a numbered caption. Density stays low: one story column, one artifact, a short credit line, and an optional disclosure for anyone who wants the implementation detail.",
+    "keyCharacteristics": [
+      "Unequal editorial spreads with a readable single-column order.",
+      "Field-blue links, graphite text and flat paper bands.",
+      "Numbered product figures, explicit project credit and native disclosures."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Paper Rule",
+        "body": "Bands alternate paper and cool chalk, and every band starts with a `1px` rule. No third surface tint, no gradient, no card fill.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "Separate content with paper tones, space and `1px` rules, not shadows. Figures are framed evidence, not floating cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do let real, captioned artifacts and ruled spreads carry the story.",
+      "Do distinguish public projects from employer work with explicit credits.",
+      "Do keep links underlined and keyboard focus visible, with the filled primary action as the underline exception."
+    ],
+    "donts": [
+      "Don't turn the masthead into a billboard or the paired spreads into a card grid.",
+      "Don't use mock imagery to stand in for work without an approved capture."
+    ]
+  }
+}

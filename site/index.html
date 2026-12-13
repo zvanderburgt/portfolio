@@ -4,147 +4,143 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta name="description" content="Zachary VanderBurgt, full-stack software developer in Elmira, Ontario. Selected work in offline delivery capture, pricing imports, grocery lists and lacrosse records.">
   <title>Zachary VanderBurgt — Full-stack software developer</title>
+  <meta name="description" content="I build software for delivery drivers, pricing teams and lacrosse fans. Explore LAXDB, Breadcrumb and my engineering work at Gerrie Electric Wholesale.">
+  <meta name="theme-color" content="#181715">
+  <link rel="canonical" href="https://zvanderburgt.netlify.app/">
+  <meta property="og:title" content="Zachary VanderBurgt — Full-stack software developer">
+  <meta property="og:description" content="From 25,000+ lacrosse players to a grocery list that learns your route. Explore my projects and the decisions behind them.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zvanderburgt.netlify.app/">
+  <meta property="og:image" content="https://zvanderburgt.netlify.app/assets/showcase.jpg">
+  <meta property="og:image:alt" content="Zachary VanderBurgt, full-stack software developer, alongside a retro computer displaying an orange ringed planet.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2076%2040%22%20fill%3D%22%23ff703c%22%3E%3Cpath%20d%3D%22M6%202h31l1%207-23%2021h23l2%208H0l1-8%2022-20H4zM39%202h10l5%2023L66%202h10L56%2038H46z%22/%3E%3C/svg%3E" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#work">Skip to selected work</a>
-  <header class="masthead wrap">
-    <div>
-      <h1>Zachary VanderBurgt</h1>
-      <p class="role">Full-stack software developer <span>Elmira, Ontario</span></p>
-      <p class="stack">C#/.NET, React, TypeScript, SQL Server and Azure</p>
-    </div>
+  <svg aria-hidden="true" width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a href="#top" class="logo" aria-label="Zachary VanderBurgt home"><svg aria-hidden="true" viewBox="0 0 76 40" fill="#ff703c"><path d="M6 2h31l1 7-23 21h23l2 8H0l1-8 22-20H4zM39 2h10l5 23L66 2h10L56 38H46z"/></svg></a>
     <nav aria-label="Portfolio">
-      <a class="primary" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+      <a href="#work">Work</a>
       <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </nav>
   </header>
-
-  <main id="work" tabindex="-1" aria-label="Selected work and experience">
-    <section class="band chalk" aria-labelledby="signal">
-      <div class="wrap spread offline">
-        <div>
-          <h2 id="signal">When the signal drops</h2>
-          <article>
-            <h3>Transportation Hub</h3>
-            <p class="credit">Professional work · Gerrie Electric Wholesale · Solo developer</p>
-            <p>A driver can lose reception halfway through a delivery. I replaced a licensed forms app with a Blazor WebAssembly PWA that validates and saves the delivery on the phone before making a network request.</p>
-            <details>
-              <summary>How offline capture works</summary>
-              <p>Drivers use their existing phones to record signatures, photos and piece counts against an ERP order. If the request fails, the local copy keeps the delivery in progress intact.</p>
-            </details>
-          </article>
-          <article>
+  <main>
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="identity">
+        <h1 id="name">Zachary <br>VanderBurgt<span aria-hidden="true">.</span></h1>
+        <p class="role">Full-stack software developer</p>
+        <p class="intro">I build tools for delivery drivers, pricing teams and lacrosse fans using C#/.NET, React, TypeScript and SQL Server.</p>
+        <div class="links actions">
+          <a class="primary" href="#work">Explore the work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          <a href="https://github.com/zvanderburgt">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="set">
+        <fieldset class="channels">
+          <legend class="sr">Choose what’s on the computer screen, then open the screen to explore</legend>
+          <label><input type="radio" name="channel" value="orbit" checked>Orbit</label>
+          <label><input type="radio" name="channel" value="lax">LAXDB</label>
+          <label><input type="radio" name="channel" value="bread">Breadcrumb</label>
+        </fieldset>
+        <div class="display">
+          <img class="machine" src="assets/machine.webp" width="1440" height="1267" alt="An original ZV desktop computer with a curved display and mechanical keyboard." fetchpriority="high">
+          <a class="orbit" href="#work" aria-label="Browse selected work"><img src="assets/orbit.webp" width="538" height="510" alt="Orange wireframe planet on the computer screen."></a>
+          <a class="lax" href="#laxdb" aria-label="View LAXDB project"><img src="assets/lax.webp" width="538" height="510" alt="LAXDB on the computer screen."></a>
+          <a class="bread" href="#breadcrumb" aria-label="View Breadcrumb project"><img src="assets/bread.webp" width="538" height="510" alt="Breadcrumb on the computer screen."></a>
+        </div>
+      </div>
+    </section>
+    <section class="paper" id="work" tabindex="-1" aria-labelledby="projects">
+      <div class="wrap">
+        <div class="heading"><h2 id="projects">Selected work</h2><span class="slots" aria-hidden="true"></span></div>
+        <article class="product sport" id="laxdb">
+          <div class="copy">
+            <h3>LAXDB</h3>
+            <p class="credit">Personal project · React, TypeScript, Postgres and Supabase</p>
+            <p>A player’s college, summer and pro stats can live on three different sites. I built LAXDB to bring them together in one career view for <strong>25,000+ players.</strong></p>
+            <p>The tricky part? A missing stat and a zero tell different stories. If a league doesn’t publish a number, I leave a gap.</p>
+            <div class="links"><a href="https://laxdb.netlify.app">Explore LAXDB <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/zvanderburgt/laxdb">LAXDB source <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          </div>
+          <figure>
+            <a href="assets/laxdb.webp" aria-label="Open the full LAXDB desktop screenshot">
+              <picture>
+                <source media="(max-width:36rem)" srcset="assets/laxdb-mobile.webp" width="780" height="1688">
+                <img src="assets/laxdb.webp" width="1440" height="900" loading="lazy" alt="LAXDB player profile for Joey Spallina.">
+              </picture>
+            </a>
+          </figure>
+        </article>
+        <article class="product shopping" id="breadcrumb">
+          <div class="copy">
             <h3>Breadcrumb</h3>
             <p class="credit">Personal project · Offline-first grocery list</p>
-            <p>Breadcrumb learns your route through a store from the order you check off groceries. It gives bulk check-offs less weight so it won’t mistake clearing the list for walking the aisles.</p>
-            <div class="links">
-              <a href="https://breadcrumbapp.netlify.app">Try Breadcrumb</a>
-              <a href="https://github.com/zvanderburgt/breadcrumb">Breadcrumb source</a>
-            </div>
-            <details>
-              <summary>How optional sync works</summary>
-              <p>You can sync through a Google Sheet you own. Breadcrumb merges changes field by field and marks each deletion with a tombstone so other devices know which items you removed.</p>
-            </details>
-          </article>
-        </div>
-        <figure>
-          <img src="assets/breadcrumb-crop.webp" width="780" height="1120" fetchpriority="high" alt="Breadcrumb shopping list with cheddar, Greek yogurt and milk grouped under Dairy &amp; Eggs.">
-          <figcaption>
-            <span><strong>Fig. 1</strong> Breadcrumb, in-store list</span>
-            <a href="assets/breadcrumb.webp">Full Breadcrumb screenshot</a>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="record">
-      <div class="wrap">
-        <h2 id="record">What belongs in the record?</h2>
-        <div class="spread records">
-          <figure>
-            <picture>
-              <source media="(max-width: 36rem)" srcset="assets/laxdb-mobile.webp" width="780" height="1688">
-              <img src="assets/laxdb.webp" width="1440" height="900" loading="lazy" alt="LAXDB player profile for Joey Spallina.">
-            </picture>
-            <figcaption>
-              <span><strong>Fig. 2</strong> LAXDB, Joey Spallina’s player profile</span>
-              <a href="assets/laxdb.webp">Full desktop screenshot</a>
-            </figcaption>
-          </figure>
-          <div>
-            <article>
-              <h3>LAXDB</h3>
-              <p class="credit">Personal project · React, TypeScript, Postgres and Supabase</p>
-              <p>A missing stat and a zero tell different stories. I bring records from multiple lacrosse leagues and sources into one career view, leaving gaps where the sources do. LAXDB documents 25,000+ players.</p>
-              <div class="links">
-                <a href="https://laxdb.netlify.app">Explore LAXDB</a>
-                <a href="https://github.com/zvanderburgt/laxdb">LAXDB source</a>
-              </div>
-            </article>
-            <article>
-              <h3>Vendor Pricing ETL Platform</h3>
-              <p class="credit">Professional work · Gerrie Electric Wholesale · Solo developer</p>
-              <p>My platform validates prices against ERP data and lets staff preview changes before committing an import. I built configurable mappings for 10+ vendors with an ASP.NET Core API and a React interface written in TypeScript.</p>
-              <details>
-                <summary>How I handled 50,000-item files</summary>
-                <p>I passed rows to SQL Server as table-valued parameters so it could process them as a set. I also profiled slow queries and tuned them.</p>
-              </details>
-            </article>
+            <p>Every time you check off groceries, Breadcrumb learns the route you walk through the store. Your next list follows it.</p>
+            <p>Clearing the whole list at checkout shouldn’t teach the app a new route. I gave bulk check-offs less weight.</p>
+            <details><summary>How optional sync works</summary><p>Two phones can share a Google Sheet you own. Breadcrumb merges each field separately and records deletions so a removed item stays off the list.</p></details>
+            <div class="links"><a href="https://breadcrumbapp.netlify.app">Try Breadcrumb <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/zvanderburgt/breadcrumb">Breadcrumb source <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
           </div>
-        </div>
+          <figure>
+            <a href="assets/breadcrumb.webp" aria-label="Open the full Breadcrumb screenshot"><img src="assets/breadcrumb-crop.webp" loading="lazy" width="780" height="1120" alt="Breadcrumb shopping list with cheddar, Greek yogurt and milk grouped under Dairy &amp; Eggs."></a>
+          </figure>
+        </article>
       </div>
     </section>
-
-    <section class="band chalk" aria-labelledby="review">
-      <div class="wrap reference">
-        <h2 id="review">Workflow and applied AI</h2>
-        <div>
-          <article>
-            <h3>Enterprise ticketing</h3>
-            <p class="credit">Professional work · Gerrie Electric Wholesale · Core developer</p>
-            <p>I co-designed the data model and interface and carried the system through company-wide launch. A step engine checks whether a ticket can move to the next stage. The system supports 20+ ticket types across 4 departments and 200+ users.</p>
-          </article>
-          <article>
-            <h3>Recognition portal</h3>
-            <p class="credit">Professional work · Gerrie Electric Wholesale · Solo developer</p>
-            <p>I built two Azure OpenAI features: document extraction to prefill submissions and a writing assistant for recognition messages. A person reviews the entire submission before it’s posted.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="band" aria-labelledby="history">
-      <div class="wrap reference">
-        <h2 id="history">Experience</h2>
-        <div>
+    <section class="experience wrap" id="experience" aria-labelledby="history">
+      <div class="heading"><h2 id="history">Experience</h2><span class="slots" aria-hidden="true"></span></div>
+      <div class="career">
+        <div class="career-intro">
           <h3>Gerrie Electric Wholesale</h3>
           <dl>
             <dt>Software Developer</dt><dd>2024–present</dd>
             <dt>Data Quality Analyst</dt><dd>2021–2024</dd>
           </dl>
-          <p>My work at Gerrie began with SQL Server and .NET ETL. I now build full-stack applications with C#/.NET, Blazor, React and TypeScript.</p>
-          <p><strong>Data and cloud:</strong> SQL Server, Postgres, Supabase and Azure</p>
-          <p><strong>Education:</strong> BSc Computer Science, Wilfrid Laurier University</p>
+          <p>I started with SQL Server and .NET data pipelines. Now I build and support the applications our drivers, pricing teams and branches use.</p>
+          <p><strong>Education</strong><br>BSc Computer Science<br>Wilfrid Laurier University</p>
+        </div>
+        <div class="systems">
+          <article id="signal">
+            <h3>Transportation Hub</h3><p class="credit">Solo developer · Blazor WebAssembly</p>
+            <p>A driver can lose reception halfway through a delivery. I replaced a licensed forms app with a progressive web app that saves the delivery on the phone first.</p>
+            <details><summary>How offline capture works</summary><p>The app validates signatures, photos and piece counts against order lines and stores them locally before making a network request. If the request fails, the driver still has the delivery in progress.</p></details>
+          </article>
+          <article id="record">
+            <h3>Vendor Pricing ETL Platform</h3><p class="credit">Solo developer · ASP.NET Core, React and SQL Server</p>
+            <p>I built a configurable importer for files from 10+ vendors. Pricing staff can check changes against ERP data and preview the results before committing an import.</p>
+            <details><summary>How I handled 50,000-item files</summary><p>I sent rows to SQL Server as table-valued parameters so it could process them as a set. I profiled slow queries and tuned the indexes they relied on.</p></details>
+          </article>
+          <article>
+            <h3>Enterprise ticketing</h3><p class="credit">Core developer · Workflow automation</p>
+            <p>I co-designed the data model and interface and carried the system through launch. Each step checks that a ticket is ready to move on. The platform supports 20+ ticket types across 4 departments for 200+ users.</p>
+          </article>
+          <article id="review">
+            <h3>Recognition portal</h3><p class="credit">Solo developer · Azure OpenAI</p>
+            <p>I built document extraction to prefill submissions and a writing assistant to help staff draft recognition messages. A person reviews each submission before it’s posted.</p>
+          </article>
         </div>
       </div>
     </section>
   </main>
-
-  <footer id="contact" class="band chalk" aria-labelledby="reach">
-    <div class="wrap reference">
-      <h2 id="reach">Contact</h2>
-      <div>
-        <p>I’m open to full-stack roles based in Waterloo Region or fully remote.</p>
-        <address class="links">
-          <a href="mailto:zvanderburgt@gmail.com">zvanderburgt@gmail.com</a>
-          <a href="https://www.linkedin.com/in/zachary-vanderburgt">LinkedIn</a>
-          <a href="https://github.com/zvanderburgt">GitHub</a>
-        </address>
-      </div>
+  <footer id="contact" aria-labelledby="reach">
+    <div class="wrap">
+      <h2 id="reach">Get in touch<span aria-hidden="true">.</span></h2>
+      <p>I’m based in Elmira, Ontario, and open to full-stack roles in Waterloo Region or remotely.</p>
+      <address class="links">
+        <a href="mailto:zvanderburgt@gmail.com">zvanderburgt@gmail.com <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://www.linkedin.com/in/zachary-vanderburgt">LinkedIn <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://github.com/zvanderburgt">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </address>
+      <div class="end"><span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Elmira, Ontario</span><a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a></div>
     </div>
   </footer>
 </body>

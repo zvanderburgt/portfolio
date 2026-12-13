@@ -1,212 +1,370 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T00:19:26Z",
+  "generatedAt": "2026-12-13T02:21:30Z",
   "title": "Design System: Zachary VanderBurgt Portfolio",
   "extensions": {
     "colorMeta": {
-      "blue": {
-        "role": "primary",
-        "displayName": "Field Blue",
-        "canonical": "#1749b8",
+      "ink": {
+        "role": "neutral",
+        "displayName": "Charcoal stock",
+        "canonical": "#181715",
         "tonalRamp": [
-          "#00052c",
-          "#001b67",
-          "#0536a5",
-          "#295dcd",
-          "#4b82f6",
-          "#83adff",
-          "#bfd5ff",
-          "#e6effe"
+          "oklch(15% 0.00191 84.59)",
+          "oklch(26% 0.00306 84.59)",
+          "oklch(38% 0.00391 84.59)",
+          "oklch(49% 0.00420 84.59)",
+          "oklch(61% 0.00395 84.59)",
+          "oklch(72% 0.00324 84.59)",
+          "oklch(84% 0.00202 84.59)",
+          "oklch(95% 0.00066 84.59)"
         ]
       },
       "paper": {
         "role": "neutral",
-        "displayName": "Paper White",
-        "canonical": "#fff"
-      },
-      "chalk": {
-        "role": "neutral",
-        "displayName": "Cool Chalk Paper",
-        "canonical": "#f5f7f9",
+        "displayName": "Warm shell",
+        "canonical": "#f5f1e8",
         "tonalRamp": [
-          "#0a0b0d",
-          "#252728",
-          "#444547",
-          "#646668",
-          "#87898b",
-          "#acaeb0",
-          "#d3d4d5",
-          "#edeef0"
+          "oklch(15% 0.00576 86.83)",
+          "oklch(26% 0.00925 86.83)",
+          "oklch(38% 0.01180 86.83)",
+          "oklch(49% 0.01269 86.83)",
+          "oklch(61% 0.01195 86.83)",
+          "oklch(72% 0.00978 86.83)",
+          "oklch(84% 0.00612 86.83)",
+          "oklch(95% 0.00199 86.83)"
         ]
       },
-      "ink": {
-        "role": "neutral",
-        "displayName": "Graphite Ink",
-        "canonical": "#202832",
+      "ember": {
+        "role": "primary",
+        "displayName": "Persimmon phosphor",
+        "canonical": "#ff703c",
         "tonalRamp": [
-          "#050c14",
-          "#1f2731",
-          "#3d4651",
-          "#5e6773",
-          "#808a96",
-          "#a5afbc",
-          "#cfd5dc",
-          "#e9eff7"
+          "oklch(15% 0.08473 39.48)",
+          "oklch(26% 0.13606 39.48)",
+          "oklch(38% 0.17354 39.48)",
+          "oklch(49% 0.18655 39.48)",
+          "oklch(61% 0.17561 39.48)",
+          "oklch(72% 0.14381 39.48)",
+          "oklch(84% 0.08992 39.48)",
+          "oklch(95% 0.02920 39.48)"
         ]
       },
-      "muted": {
+      "mist": {
         "role": "neutral",
-        "displayName": "Muted Slate",
-        "canonical": "#506175",
+        "displayName": "Mist",
+        "canonical": "#c1bdb5",
         "tonalRamp": [
-          "#010b1b",
-          "#182739",
-          "#364659",
-          "#57687c",
-          "#798ba0",
-          "#9db0c6",
-          "#cbd5e2",
-          "#e5f0fd"
+          "oklch(15% 0.00544 84.58)",
+          "oklch(26% 0.00874 84.58)",
+          "oklch(38% 0.01115 84.58)",
+          "oklch(49% 0.01198 84.58)",
+          "oklch(61% 0.01128 84.58)",
+          "oklch(72% 0.00924 84.58)",
+          "oklch(84% 0.00577 84.58)",
+          "oklch(95% 0.00188 84.58)"
         ]
       },
-      "rule": {
+      "ash": {
         "role": "neutral",
-        "displayName": "Hairline Rule Grey",
-        "canonical": "#dce2e8"
+        "displayName": "Ash",
+        "canonical": "#58554e",
+        "tonalRamp": [
+          "oklch(15% 0.00537 87.53)",
+          "oklch(26% 0.00861 87.53)",
+          "oklch(38% 0.01099 87.53)",
+          "oklch(49% 0.01181 87.53)",
+          "oklch(61% 0.01112 87.53)",
+          "oklch(72% 0.00911 87.53)",
+          "oklch(84% 0.00569 87.53)",
+          "oklch(95% 0.00185 87.53)"
+        ]
+      },
+      "edge": {
+        "role": "neutral",
+        "displayName": "Dark seam",
+        "canonical": "#413e39",
+        "tonalRamp": [
+          "oklch(15% 0.00425 80.68)",
+          "oklch(26% 0.00683 80.68)",
+          "oklch(38% 0.00871 80.68)",
+          "oklch(49% 0.00936 80.68)",
+          "oklch(61% 0.00881 80.68)",
+          "oklch(72% 0.00722 80.68)",
+          "oklch(84% 0.00451 80.68)",
+          "oklch(95% 0.00147 80.68)"
+        ]
+      },
+      "keyline": {
+        "role": "neutral",
+        "displayName": "Shell seam",
+        "canonical": "#c8c3b9",
+        "tonalRamp": [
+          "oklch(15% 0.00675 84.59)",
+          "oklch(26% 0.01085 84.59)",
+          "oklch(38% 0.01383 84.59)",
+          "oklch(49% 0.01487 84.59)",
+          "oklch(61% 0.01400 84.59)",
+          "oklch(72% 0.01146 84.59)",
+          "oklch(84% 0.00717 84.59)",
+          "oklch(95% 0.00233 84.59)"
+        ]
+      },
+      "plate": {
+        "role": "neutral",
+        "displayName": "Exhibit plate",
+        "canonical": "#e2ddd2",
+        "tonalRamp": [
+          "oklch(15% 0.00717 86.43)",
+          "oklch(26% 0.01151 86.43)",
+          "oklch(38% 0.01468 86.43)",
+          "oklch(49% 0.01578 86.43)",
+          "oklch(61% 0.01485 86.43)",
+          "oklch(72% 0.01217 86.43)",
+          "oklch(84% 0.00761 86.43)",
+          "oklch(95% 0.00247 86.43)"
+        ]
+      },
+      "well": {
+        "role": "neutral",
+        "displayName": "Switch well",
+        "canonical": "#10100e",
+        "tonalRamp": [
+          "oklch(15% 0.00184 106.82)",
+          "oklch(26% 0.00295 106.82)",
+          "oklch(38% 0.00377 106.82)",
+          "oklch(49% 0.00405 106.82)",
+          "oklch(61% 0.00381 106.82)",
+          "oklch(72% 0.00312 106.82)",
+          "oklch(84% 0.00195 106.82)",
+          "oklch(95% 0.00063 106.82)"
+        ]
+      },
+      "key": {
+        "role": "neutral",
+        "displayName": "Keycap",
+        "canonical": "#292825",
+        "tonalRamp": [
+          "oklch(15% 0.00254 91.58)",
+          "oklch(26% 0.00409 91.58)",
+          "oklch(38% 0.00521 91.58)",
+          "oklch(49% 0.00560 91.58)",
+          "oklch(61% 0.00527 91.58)",
+          "oklch(72% 0.00432 91.58)",
+          "oklch(84% 0.00270 91.58)",
+          "oklch(95% 0.00088 91.58)"
+        ]
+      },
+      "lamp-rim": {
+        "role": "neutral",
+        "displayName": "Unlit lamp rim",
+        "canonical": "#7c796e",
+        "tonalRamp": [
+          "oklch(15% 0.00765 94.33)",
+          "oklch(26% 0.01228 94.33)",
+          "oklch(38% 0.01566 94.33)",
+          "oklch(49% 0.01684 94.33)",
+          "oklch(61% 0.01585 94.33)",
+          "oklch(72% 0.01298 94.33)",
+          "oklch(84% 0.00812 94.33)",
+          "oklch(95% 0.00264 94.33)"
+        ]
+      },
+      "selection": {
+        "role": "primary",
+        "displayName": "Peach selection",
+        "canonical": "#ffac89",
+        "tonalRamp": [
+          "oklch(15% 0.04953 43.64)",
+          "oklch(26% 0.07953 43.64)",
+          "oklch(38% 0.10144 43.64)",
+          "oklch(49% 0.10905 43.64)",
+          "oklch(61% 0.10265 43.64)",
+          "oklch(72% 0.08406 43.64)",
+          "oklch(84% 0.05256 43.64)",
+          "oklch(95% 0.01707 43.64)"
+        ]
       }
     },
     "typographyMeta": {
       "display": {
-        "displayName": "Chapter headline",
-        "purpose": "Section-opening h2; largest type on the surface."
+        "displayName": "Display",
+        "purpose": "Two-line name."
       },
-      "reference-heading": {
-        "displayName": "Reference headline",
-        "purpose": "Workflow, experience and contact headings; deliberately smaller."
+      "role": {
+        "displayName": "Role",
+        "purpose": "Job title under the name."
       },
-      "identity": {
-        "displayName": "Identity name",
-        "purpose": "The single h1 in the masthead; never the loudest line on the page."
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings beside the vents."
       },
       "title": {
-        "displayName": "Project title",
-        "purpose": "h3 project names inside articles."
+        "displayName": "Title",
+        "purpose": "Public project names."
+      },
+      "system": {
+        "displayName": "System",
+        "purpose": "Employer and system names."
+      },
+      "contact": {
+        "displayName": "Contact",
+        "purpose": "Closing invitation."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Prose, credits and utility text; capped at 68ch."
+        "purpose": "Introductions and engineering explanations."
+      },
+      "credit": {
+        "displayName": "Credit",
+        "purpose": "Ownership and technology notes."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Links, summaries, nav and emphasis at weight 600."
+        "purpose": "Navigation, actions and disclosure summaries."
       },
-      "credit": {
-        "displayName": "Credit line",
-        "purpose": "Ownership and stack line under a project title."
-      },
-      "caption": {
-        "displayName": "Figure caption",
-        "purpose": "Numbered caption and full-image link under captures."
+      "channel": {
+        "displayName": "Channel",
+        "purpose": "Computer channel keys."
       }
     },
-    "shadows": [],
-    "motion": [],
+    "shadows": [
+      {
+        "name": "product-capture",
+        "value": "0 20px 48px #18171526,0 2px 6px #18171512",
+        "purpose": "Lift the linked product capture above its patterned plate."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.23,1,.32,1)",
+        "purpose": "Screen reveals and pointer transforms."
+      },
+      {
+        "name": "phosphor",
+        "value": ".22s",
+        "purpose": "Reveal the selected image from scaleY(.88) and opacity .3 unless the selector has visible keyboard focus or motion is reduced."
+      },
+      {
+        "name": "hover",
+        "value": ".18s",
+        "purpose": "Move arrows and magnify screens for fine pointers when motion is permitted."
+      }
+    ],
     "breakpoints": [
       {
-        "name": "wide",
-        "value": "992px"
+        "name": "compact-columns-max",
+        "value": "64rem"
       },
       {
-        "name": "medium",
-        "value": "768px"
+        "name": "stack-max",
+        "value": "48rem"
       },
       {
-        "name": "small",
-        "value": "576px"
+        "name": "square-plates-max",
+        "value": "36rem"
       },
       {
-        "name": "narrow",
-        "value": "384px"
+        "name": "compact-controls-max",
+        "value": "24rem"
+      },
+      {
+        "name": "sticky-width-min",
+        "value": "64rem"
+      },
+      {
+        "name": "sticky-height-min",
+        "value": "41rem"
       }
     ]
   },
   "components": [
     {
-      "name": "Primary link",
+      "name": "ZV masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "The mark returns home. The three text links jump to sections.",
+      "html": "<header class=\"ds-head\"><a href=\"#top\" class=\"ds-logo\" aria-label=\"Zachary VanderBurgt home\"><svg aria-hidden=\"true\" viewBox=\"0 0 76 40\" fill=\"currentColor\"><path d=\"M6 2h31l1 7-23 21h23l2 8H0l1-8 22-20H4zM39 2h10l5 23L66 2h10L56 38H46z\"/></svg></a> <nav aria-label=\"Portfolio\"> <a href=\"#work\">Work</a> <a href=\"#experience\">Experience</a> <a href=\"#contact\">Get in touch <svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M5.5 5H19v13.5\"/></svg></a> </nav></header>",
+      "css": ".ds-head{display:flex;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:16px;background:var(--ink, #181715);color:var(--paper, #f5f1e8);font:800 1rem/1.6 Manrope,sans-serif;justify-content:space-between;min-height:92px;border-bottom:1px solid var(--edge, #413e39);}.ds-head nav{display:flex;align-items:center;flex-wrap:wrap;gap:4px 24px}.ds-head a{display:inline-flex;align-items:center;min-height:44px;gap:8px;color:inherit;font-weight:800;text-decoration:none;text-underline-offset:.28em}.ds-head .ds-icon{width:1.13em;height:1.13em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.ds-head a:focus-visible{outline:3px solid var(--ember, #ff703c);outline-offset:5px}@media(hover:hover) and (pointer:fine){.ds-head a:not(.ds-primary):hover{text-decoration:underline 2px}}@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){.ds-head .ds-icon{transition:transform .18s var(--ease, cubic-bezier(.23,1,.32,1))}.ds-head a:hover .ds-icon{transform:translate(2px,-2px)}}.ds-head nav{gap:clamp(1rem,2.5vw,2.5rem)}.ds-head .ds-logo{width:64px;color:var(--ember, #ff703c)}.ds-head .ds-logo svg{width:100%}.ds-head nav a:last-child .ds-icon{color:var(--ember, #ff703c)}@media(max-width:48rem){.ds-head{min-height:72px}.ds-head .ds-logo{width:48px}.ds-head nav{gap:16px;font-size:.875rem}.ds-head nav a{gap:4px}}@media(max-width:24rem){.ds-head nav{gap:12px;font-size:.8125rem}.ds-head .ds-logo{width:38px}}"
+    },
+    {
+      "name": "Explore the work",
       "kind": "button",
       "refersTo": "primary-link",
-      "description": "The single filled action; paper on field blue, graphite on hover.",
-      "html": "<a class=\"ds-primary\" href=\"#work\">Explore the work <span aria-hidden=\"true\">↓</span></a>",
-      "css": ".ds-primary{display:inline-block;padding:.68rem 1.12rem;color:var(--paper);background:var(--blue);border-radius:.3rem;font:600 1.0625rem/1.46 \"Source Sans 3\",sans-serif;text-decoration:none}.ds-primary span{margin-left:.45em}.ds-primary:hover{background:var(--ink);color:var(--paper)}.ds-primary:focus-visible{outline:3px solid var(--blue);outline-offset:4px}"
+      "description": "A single filled anchor jumps to work. GitHub stays a plain link.",
+      "html": "<div class=\"ds-actions\"> <a class=\"ds-primary\" href=\"#work\">Explore the work <svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M12 3v17M5 13l7 7 7-7\"/></svg></a> <a href=\"https://github.com/zvanderburgt\">GitHub <svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M5.5 5H19v13.5\"/></svg></a> </div>",
+      "css": ".ds-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:16px;background:var(--ink, #181715);color:var(--paper, #f5f1e8);font:800 1rem/1.6 Manrope,sans-serif;}.ds-actions a{display:inline-flex;align-items:center;min-height:44px;gap:8px;color:inherit;font-weight:800;text-decoration:none;text-underline-offset:.28em}.ds-actions .ds-icon{width:1.13em;height:1.13em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.ds-actions a:focus-visible{outline:3px solid var(--ember, #ff703c);outline-offset:5px}@media(hover:hover) and (pointer:fine){.ds-actions a:not(.ds-primary):hover{text-decoration:underline 2px}}@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){.ds-actions .ds-icon{transition:transform .18s var(--ease, cubic-bezier(.23,1,.32,1))}.ds-actions a:hover .ds-icon{transform:translate(2px,-2px)}}.ds-actions .ds-primary{color:var(--ink, #181715);background:var(--ember, #ff703c);padding:16px 24px;gap:16px;border-radius:8px}@media(hover:hover) and (pointer:fine){.ds-actions .ds-primary:hover{background:var(--paper, #f5f1e8)}}@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){.ds-actions .ds-primary:hover .ds-icon{transform:translateY(3px)}}@media(max-width:48rem){.ds-actions{font-size:.9375rem;gap:24px}.ds-actions .ds-primary{padding:12px 16px}}@media(max-width:24rem){.ds-actions{font-size:.875rem;gap:16px}.ds-actions .ds-primary{gap:8px}}"
     },
     {
-      "name": "Masthead navigation",
-      "kind": "nav",
-      "refersTo": "nav-link",
-      "description": "In-page navigation that wraps; primary action first, quiet graphite links after it.",
-      "html": "<nav class=\"ds-nav\" aria-label=\"Portfolio\"><a class=\"ds-nav-primary\" href=\"#work\">Explore the work <span aria-hidden=\"true\">↓</span></a><a class=\"ds-nav-link\" href=\"#experience\">Experience</a><a class=\"ds-nav-link\" href=\"#contact\">Contact</a></nav>",
-      "css": ".ds-nav{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1.5rem;font:400 1.0625rem/1.46 \"Source Sans 3\",sans-serif}.ds-nav-primary{padding:.68rem 1.12rem;color:var(--paper);background:var(--blue);border-radius:.3rem;font-weight:600;text-decoration:none}.ds-nav-primary span{margin-left:.45em}.ds-nav-primary:hover{background:var(--ink);color:var(--paper)}.ds-nav-link{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--muted);text-underline-offset:.2em}.ds-nav-link:hover{color:var(--blue);text-decoration-thickness:2px;text-decoration-color:currentColor}.ds-nav a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}"
+      "name": "Computer channel keys",
+      "kind": "input",
+      "refersTo": "channel-rail",
+      "description": "Select Orbit, LAXDB or Breadcrumb with a click or the arrow keys. Only the tuned lamp lights up.",
+      "html": "<div class=\"ds-bank\"><fieldset class=\"ds-channels\"> <legend class=\"ds-sr\">Choose a computer channel</legend> <label><input type=\"radio\" name=\"ds-channel\" value=\"orbit\" checked>Orbit</label> <label><input type=\"radio\" name=\"ds-channel\" value=\"lax\">LAXDB</label> <label><input type=\"radio\" name=\"ds-channel\" value=\"bread\">Breadcrumb</label> </fieldset></div>",
+      "css": ".ds-bank{padding:12px;background:var(--ink, #181715)}.ds-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.ds-channels { min-inline-size:0; border:1px solid var(--edge, #413e39); background:#10100e; padding:4px; border-radius:10px; gap:4px; margin:0;display:flex;align-items:center;flex-wrap:wrap;width:fit-content;font-family:Manrope,sans-serif;line-height:1.6; font-size:.875rem; color:var(--mist, #c1bdb5); }\n.ds-channels label { display:flex;align-items:center;min-height:44px; gap:8px; padding:0 16px; border-radius:6px; background:#292825; cursor:pointer; font-weight:800; }\n.ds-channels input { margin:0; appearance:none; border:1px solid #7c796e; background:var(--ink, #181715); border-radius:50%; width:8px; height:8px; cursor:pointer; }\n.ds-channels input:checked { background:var(--ember, #ff703c); border-color:var(--ember, #ff703c); }\n.ds-channels label:has(:checked) { color:var(--paper, #f5f1e8); background:var(--edge, #413e39); }\n.ds-channels label:has(:focus-visible) { outline:2px solid var(--ember, #ff703c); outline-offset:1px; }\n.ds-channels input:focus-visible { outline:none; }\n@media(hover:hover) and (pointer:fine){.ds-channels label:hover{color:var(--paper, #f5f1e8)}}@media(max-width:64rem){.ds-channels{font-size:.8125rem}.ds-channels label{padding-inline:12px}}@media(max-width:24rem){.ds-channels label{padding-inline:8px;gap:4px}}@media(forced-colors:active){.ds-channels input{appearance:auto}} .ds-channels{max-width:100%;min-inline-size:0;flex-wrap:wrap;justify-content:center}"
     },
     {
-      "name": "Band",
+      "name": "Project destinations",
       "kind": "custom",
-      "description": "A full-width ruled section on chalk paper; every band starts with the same top rule.",
-      "html": "<section class=\"ds-band\"><h2>When the signal drops</h2><p>A driver can lose reception halfway through a delivery. The app validates and saves the signature, photos and piece counts on the phone before it makes a network request.</p></section>",
-      "css": ".ds-band{border-top:1px solid var(--rule);background:var(--chalk);padding:clamp(2rem,3vw,3rem) clamp(1rem,5vw,5rem);color:var(--ink)}.ds-band h2{margin:0 0 clamp(1.5rem,2.5vw,2.25rem);font:600 clamp(2.6rem,4.9vw,4.3rem)/1.02 \"Bricolage Grotesque\",sans-serif;letter-spacing:-.04em;text-wrap:balance}.ds-band p{max-width:68ch;margin:0;font:400 clamp(1.0625rem,1rem + .2vw,1.1875rem)/1.46 \"Source Sans 3\",sans-serif;text-wrap:pretty}@media (max-width:62rem){.ds-band{padding-inline:4vw}}@media (max-width:48rem){.ds-band{padding:1.75rem max(1rem,5vw)}.ds-band h2{font-size:clamp(2rem,8.9vw,3.25rem);margin-bottom:1.2rem}}"
+      "refersTo": "project-link",
+      "description": "Open the live project or inspect its source.",
+      "html": "<div class=\"ds-project\"><div class=\"ds-links\"><a href=\"https://laxdb.netlify.app\">Explore LAXDB <svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M5.5 5H19v13.5\"/></svg></a><a href=\"https://github.com/zvanderburgt/laxdb\">LAXDB source <svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M5.5 5H19v13.5\"/></svg></a></div></div>",
+      "css": ".ds-project{display:flex;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:16px;background:var(--paper, #f5f1e8);color:var(--ink, #181715);font:800 1rem/1.6 Manrope,sans-serif;}.ds-project .ds-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 24px}.ds-project a{display:inline-flex;align-items:center;min-height:44px;gap:8px;color:inherit;font-weight:800;text-decoration:underline 1px;text-underline-offset:.28em}.ds-project .ds-icon{width:1.13em;height:1.13em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.ds-project a:focus-visible{outline:3px solid var(--ink, #181715);outline-offset:5px}@media(hover:hover) and (pointer:fine){.ds-project a:not(.ds-primary):hover{text-decoration:underline 2px}}@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){.ds-project .ds-icon{transition:transform .18s var(--ease, cubic-bezier(.23,1,.32,1))}.ds-project a:hover .ds-icon{transform:translate(2px,-2px)}}@media(max-width:64rem){.ds-project .ds-links{gap:4px 16px}}@media(max-width:48rem){.ds-project{font-size:.9375rem}}@media(max-width:24rem){.ds-project{font-size:.875rem}}"
     },
     {
-      "name": "Evidence figure",
-      "kind": "card",
-      "refersTo": "figure-caption",
-      "description": "A real capture with a numbered caption; the whole frame opens the full screenshot.",
-      "html": "<figure class=\"ds-figure\"><div class=\"ds-figure-shot\" role=\"img\" aria-label=\"Product capture placeholder\">capture</div><figcaption><span><strong>Fig. 1</strong> Breadcrumb, in-store list</span><a href=\"#capture\">Full Breadcrumb screenshot</a></figcaption></figure>",
-      "css": ".ds-figure{position:relative;margin:0;font:400 .95rem/1.35 \"Source Sans 3\",sans-serif;color:var(--muted)}.ds-figure-shot{display:grid;place-items:center;aspect-ratio:780/1120;border:1px solid var(--rule);background:var(--chalk);color:var(--muted);font-size:.95rem}.ds-figure:hover .ds-figure-shot{border-color:var(--blue)}.ds-figure figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem .5rem;margin-top:.65rem}.ds-figure figcaption strong{color:var(--blue);margin-right:.4em}.ds-figure figcaption a{color:var(--blue);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.ds-figure figcaption a::after{content:\"\";position:absolute;inset:0;cursor:zoom-in}.ds-figure figcaption a:hover{color:var(--ink);text-decoration-thickness:2px}.ds-figure figcaption a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}"
+      "name": "Contact links",
+      "kind": "custom",
+      "refersTo": "contact-link",
+      "description": "Email and profile links share the orange contact panel.",
+      "html": "<div class=\"ds-reach\"><address class=\"ds-links\"> <a href=\"mailto:zvanderburgt@gmail.com\">zvanderburgt@gmail.com <svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M5.5 5H19v13.5\"/></svg></a> <a href=\"https://www.linkedin.com/in/zachary-vanderburgt\">LinkedIn <svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M5.5 5H19v13.5\"/></svg></a> <a href=\"https://github.com/zvanderburgt\">GitHub <svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M5.5 5H19v13.5\"/></svg></a> </address></div>",
+      "css": ".ds-reach{display:flex;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:16px;background:var(--ember, #ff703c);color:var(--ink, #181715);font:800 1rem/1.6 Manrope,sans-serif;}.ds-reach .ds-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 24px}.ds-reach a{display:inline-flex;align-items:center;min-height:44px;gap:8px;color:inherit;font-weight:800;text-decoration:underline 1px;text-underline-offset:.28em}.ds-reach .ds-icon{width:1.13em;height:1.13em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.ds-reach a:focus-visible{outline:3px solid var(--ink, #181715);outline-offset:5px}@media(hover:hover) and (pointer:fine){.ds-reach a:not(.ds-primary):hover{text-decoration:underline 2px}}@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){.ds-reach .ds-icon{transition:transform .18s var(--ease, cubic-bezier(.23,1,.32,1))}.ds-reach a:hover .ds-icon{transform:translate(2px,-2px)}}.ds-reach address{font-style:normal;gap:12px 32px}@media(max-width:48rem){.ds-reach address{gap:4px 24px}}@media(max-width:48rem){.ds-reach{font-size:.9375rem}}@media(max-width:24rem){.ds-reach{font-size:.875rem}}"
     },
     {
-      "name": "Inline disclosure",
+      "name": "Optional sync",
       "kind": "custom",
       "refersTo": "disclosure",
-      "description": "A native details/summary that reveals implementation detail without leaving the story.",
-      "html": "<details class=\"ds-details\"><summary>How offline capture works</summary><p>Drivers record each delivery against an ERP order. The local copy keeps the delivery in progress intact if the request fails.</p></details>",
-      "css": ".ds-details{margin-top:.65rem;font:400 1.0625rem/1.46 \"Source Sans 3\",sans-serif;color:var(--ink)}.ds-details summary{width:fit-content;cursor:pointer;color:var(--blue);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.ds-details summary::marker{font-size:.78em}.ds-details summary:hover{color:var(--ink);text-decoration-thickness:2px}.ds-details summary:focus-visible{outline:3px solid var(--blue);outline-offset:4px}.ds-details p{margin:.55rem 0 0;max-width:68ch;font-weight:400}"
+      "description": "Expand the Breadcrumb note on warm shell.",
+      "html": "<details class=\"ds-sync\"><summary>How optional sync works</summary><p>Two phones can share a Google Sheet you own. Breadcrumb merges each field separately and records deletions so a removed item stays off the list.</p></details>",
+      "css": ".ds-sync{padding:16px;background:var(--paper, #f5f1e8);color:var(--ink, #181715);font:500 clamp(1rem,1.22vw,1.125rem)/1.6 Manrope,sans-serif}.ds-sync summary{display:flex;width:fit-content;align-items:center;gap:12px;min-height:44px;font-size:1rem;font-weight:800;cursor:pointer;list-style:none}.ds-sync summary::-webkit-details-marker{display:none}.ds-sync summary::before{content:\"\";display:block;width:8px;height:8px;flex:none;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(-45deg)}.ds-sync[open]>summary::before{transform:rotate(45deg)}.ds-sync p{margin:0;padding-block:8px;color:var(--ink, #181715)}.ds-sync summary:focus-visible{outline:3px solid var(--ink, #181715);outline-offset:5px}@media(hover:hover) and (pointer:fine){.ds-sync summary:hover{text-decoration:underline 2px;text-underline-offset:.28em}}"
     },
     {
-      "name": "Reference list",
+      "name": "Offline capture",
       "kind": "custom",
-      "refersTo": "reference-list",
-      "description": "Ruled definition pairs for dates; labels left, tabular dates right.",
-      "html": "<dl class=\"ds-dl\"><dt>Software Developer</dt><dd>2024–present</dd><dt>Data Quality Analyst</dt><dd>2021–2024</dd></dl>",
-      "css": ".ds-dl{display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;margin:1rem 0;padding:.75rem 0;border-block:1px solid var(--rule);font:400 1.0625rem/1.46 \"Source Sans 3\",sans-serif}.ds-dl dt{color:var(--ink);font-weight:600}.ds-dl dd{margin:0;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}"
+      "refersTo": "disclosure-dark",
+      "description": "Expand the Transportation Hub note on charcoal.",
+      "html": "<details class=\"ds-offline\"><summary>How offline capture works</summary><p>The app validates signatures, photos and piece counts against order lines and stores them locally before making a network request. If the request fails, the driver still has the delivery in progress.</p></details>",
+      "css": ".ds-offline{padding:16px;background:var(--ink, #181715);color:var(--paper, #f5f1e8);font:500 clamp(1rem,1.22vw,1.125rem)/1.6 Manrope,sans-serif}.ds-offline summary{display:flex;width:fit-content;align-items:center;gap:12px;min-height:44px;font-size:1rem;font-weight:800;cursor:pointer;list-style:none}.ds-offline summary::-webkit-details-marker{display:none}.ds-offline summary::before{content:\"\";display:block;width:8px;height:8px;flex:none;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(-45deg)}.ds-offline[open]>summary::before{transform:rotate(45deg)}.ds-offline p{margin:0;padding-block:8px;color:var(--mist, #c1bdb5)}.ds-offline summary:focus-visible{outline:3px solid var(--ember, #ff703c);outline-offset:5px}@media(hover:hover) and (pointer:fine){.ds-offline summary:hover{text-decoration:underline 2px;text-underline-offset:.28em}}"
     }
   ],
   "narrative": {
-    "northStar": "Paired field guide",
-    "overview": "Read the work like a field guide: put related examples on an unequal spread and let a real product capture show what words alone cannot. Cool paper, graphite type and thin rules give the page the character of a reference manual. Section titles carry the visual weight; identity and navigation stay compact.\n\nThe surface is quiet on purpose. One white and one cool chalk paper tone, a single saturated field blue and hairline rules do all the separating, and every image is a capture of shipped work with a numbered caption. Density stays low: one story column, one artifact, a short credit line, and an optional disclosure for anyone who wants the implementation detail.",
+    "northStar": "The ZV computer launch poster",
+    "overview": "Set Zachary VanderBurgt’s name as large as the machine beside it. The orange period picks up the light from the wireframe planet on the CRT. The slanted ZV mark, vents and row of channel keys make the computer feel like a product with its own manufacturer.\n\nGive the illustration and the evidence different jobs. The computer invites visitors to tune in. The warm, light exhibits show the actual software at a readable size. Back on charcoal, the type alone carries the engineering stories.",
     "keyCharacteristics": [
-      "Unequal editorial spreads with a readable single-column order.",
-      "Field-blue links, graphite text and flat paper bands.",
-      "Numbered product figures, explicit project credit and native disclosures."
+      "Two lines of tightly set Manrope opposite a sculpted desktop computer and keyboard.",
+      "A persimmon signal that runs from the screen and switches to the contact panel.",
+      "Real product captures on patterned plates, with plain language about who built what."
     ],
     "rules": [
       {
-        "name": "The Two-Paper Rule",
-        "body": "Bands alternate paper and cool chalk, and every band starts with a `1px` rule. No third surface tint, no gradient, no card fill.",
+        "name": "The Pilot Light Rule",
+        "body": "On the switch bank, light only the selected lamp. Hover brightens the label without changing the selection.",
         "section": "colors"
       },
       {
-        "name": "The Flat Paper Rule",
-        "body": "Separate content with paper tones, space and `1px` rules, not shadows. Figures are framed evidence, not floating cards.",
+        "name": "The Object Rule",
+        "body": "Give the shadow to the captured product. Leave the surrounding plate, project copy and section boundaries flat.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "Do let real, captioned artifacts and ruled spreads carry the story.",
-      "Do distinguish public projects from employer work with explicit credits.",
-      "Do keep links underlined and keyboard focus visible, with the filled primary action as the underline exception."
+      "Do keep the direct work link available without operating the computer.",
+      "Do distinguish personal projects, solo work and team contributions in visible credits.",
+      "Do preserve keyboard access, visible focus and the original full-size capture behind a crop."
     ],
     "donts": [
-      "Don't turn the masthead into a billboard or the paired spreads into a card grid.",
-      "Don't use mock imagery to stand in for work without an approved capture."
+      "Don't present illustrated channel artwork as a screenshot of shipped software.",
+      "Don't turn the channel keys into badges or the project rows into equal tiles.",
+      "Don't invent employer imagery, fill missing statistics with zero or claim team work as solo work."
     ]
   }
 }

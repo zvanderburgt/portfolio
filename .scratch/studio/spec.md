@@ -1,0 +1,5 @@
+# Replace the portfolio field guide
+Problem: identity and product stories currently resemble a generic document. A recruiter arriving on a phone or from a shared link needs to remember a developer and inspect a working product immediately.
+Solution: a custom, functional retro machine paired with an oversized name, then art-directed product exhibits, signed work experience and direct contact. Reuse the same real proof and existing privacy settings. No new claims, headshot, tracking, CMS, runtime dependencies or backend.
+Stories: Visitors can jump to either app from the opening, browse work with no scripting, expand engineering decisions by keyboard, and contact the developer. Sharing should show bespoke art rather than a generic link.
+Proof: Chromium offline and live tests, screenshot review, keyboard and automated accessibility tests. Compare served assets and deployment ID. Rollback: republish previous Netlify deploy 6b1df8c9d127bd070f1584a7. Local tracker; scope sized as a full visual redesign (unsure 0.64).

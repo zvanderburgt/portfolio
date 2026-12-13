@@ -39,7 +39,7 @@ const expected = [
         brokenAnchors: Array.from(document.querySelectorAll('a[href^="#"]')).map(a => a.hash).filter(h => !h || !document.getElementById(decodeURIComponent(h.slice(1)))),
         localLinks: Array.from(document.querySelectorAll('a[href]')).map(a => a.href).filter(h => h.startsWith('file:') && !h.includes('#')),
         externalLinks: Array.from(document.querySelectorAll('a[href]')).map(a => a.href.replace(/\/$/, '')),
-        imgAlts: Array.from(document.images).every(i => i.alt.trim()),
+        imgAlts: Array.from(document.images).every(i => i.alt.trim() || i.getAttribute('role') === 'presentation'),
         imgCurrent: Array.from(document.images, i => i.currentSrc.split('/').pop()),
         fonts: Array.from(document.fonts, f => ({ family: f.family, status: f.status })),
         index: document.querySelector('meta[name="robots"]')?.content,
@@ -48,8 +48,7 @@ const expected = [
       assert.equal(content.brokenAnchors.length, 0);
       assert.equal(content.imgAlts, true);
       assert.ok(content.imgCurrent.length >= 2);
-      assert.ok(content.fonts.some(f => f.family.includes('Bricolage') && f.status === 'loaded'));
-      assert.ok(content.fonts.some(f => f.family.includes('Source Sans') && f.status === 'loaded'));
+      assert.ok(content.fonts.some(f => f.family.includes('Manrope') && f.status === 'loaded'));
       assert.match(content.index, /noindex/);
       const breadcrumb = page.getByRole('heading', { name: 'Breadcrumb', exact: true });
       const demoLink = page.getByRole('link', { name: 'Try Breadcrumb' });
@@ -58,10 +57,23 @@ const expected = [
       if (width <= 768) {
         assert.ok(demo.y + demo.height <= image.y, `Breadcrumb description and demo link must precede its screenshot at ${width}px`);
       } else {
-        assert.ok(image.x >= project.x + project.width && image.y < project.y, `Breadcrumb screenshot must sit beside the paired stories at ${width}px`);
+        assert.ok(image.x >= project.x + project.width && image.y < demo.y + demo.height, `Breadcrumb screenshot must sit beside the paired stories at ${width}px`);
       }
       for (const href of content.localLinks) await fs.access(new URL(href));
       for (const href of expected) assert.ok(content.externalLinks.includes(href), `missing ${href}`);
+      const channel = page.getByRole('radio', {name:'Orbit', exact:true});
+      await channel.focus();
+      for (const href of ['#laxdb','#breadcrumb','#work']) {
+        await page.keyboard.press('ArrowRight');
+        const target = page.locator('.display a:visible');
+        assert.equal(await target.count(),1);
+        assert.equal(await target.getAttribute('href'),href);
+        await target.click();
+        assert.equal(new URL(page.url()).hash,href);
+        await page.getByRole('radio',{checked:true}).focus();
+      }
+      await page.goto('about:blank');
+      await page.goto(url);
       const primary = page.getByRole('link', { name: /explore the work/i });
       assert.equal(await primary.getAttribute('href'), '#work');
       const skip = page.getByRole('link', { name: /skip/i });

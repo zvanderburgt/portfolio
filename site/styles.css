@@ -185,7 +185,8 @@ address { font-style:normal; margin:24px 0 var(--section); }
 @media (forced-colors:active) { .channels input { appearance:auto; } }
 @media print {
   @page { margin:12mm; }
-  :root { color-scheme:light; --ink:#191919; --paper:#fff; --mist:#343434; --ember:#191919; --gutter:0px; --section:16px; }
+  :root { color-scheme:light; --ink:#191919; --paper:#fff; --ember:#191919; --gutter:0px; --section:16px; }
+  .hero .intro,.career p,.career dd { color:#343434; }
   body,footer,.paper { background:white; color:black; font-size:10pt; }
   header,.set,.actions,.slots,.end,.skip,summary { display:none; }
   h1,h2,footer h2 { font-size:24pt; }

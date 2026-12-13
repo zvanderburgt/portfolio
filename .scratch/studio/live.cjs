@@ -1,6 +1,8 @@
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || '/opt/data/workspace/breadcrumb/node_modules/playwright');
 const assert = require('node:assert/strict');
-const url = 'https://zvanderburgt.netlify.app/';
+const { pathToFileURL } = require('node:url');
+const { resolve } = require('node:path');
+const url = process.argv[2] ? pathToFileURL(resolve(process.argv[2], 'index.html')).href : 'https://zvanderburgt.netlify.app/';
 (async () => {
   const browser = await chromium.launch({executablePath:process.env.CHROME || '/opt/hermes/tools/chromium-1248/chrome-linux64/chrome',args:['--no-sandbox']});
   try {
@@ -10,9 +12,9 @@ const url = 'https://zvanderburgt.netlify.app/';
       page.on('response',r=>{if(r.status()>=400)errors.push(r.url())});
       page.on('pageerror',err=>errors.push(err.message));
       const res=await page.goto(url,{waitUntil:'load'});
-      assert.equal(res.status(),200);
+      if (!url.startsWith('file:')) assert.equal(res.status(),200);
       assert.equal(page.url(),url);
-      assert.equal(await page.locator('meta[property="og:image"]').getAttribute('content'),url+'assets/showcase.jpg');
+      assert.equal(await page.locator('meta[property="og:image"]').getAttribute('content'),'https://zvanderburgt.netlify.app/assets/showcase.jpg');
       const measurement=await page.evaluate(async()=>{
         for(const img of document.images) {img.loading='eager';await img.decode()}
         await document.fonts.ready;
@@ -22,7 +24,7 @@ const url = 'https://zvanderburgt.netlify.app/';
       });
       assert.equal(measurement.width,width);assert.ok(measurement.fonts>=1);assert.ok(measurement.ratios.every(n=>n>=4.5));
       const press=width===390?'tap':'click';
-      for (const [label,hash] of [['LAXDB','#laxdb'],['Breadcrumb','#breadcrumb'],['Orbit','#work']]) {
+      for (const [label,hash] of [['LAXDB','#laxdb'],['Breadcrumb','#breadcrumb'],['Ghost Hand','#ghost-hand'],['Monitor Match','#monitor-match'],['Home','#work']]) {
         await page.locator('.channels label').filter({hasText:label})[press]();
         const selected=page.locator('.display a:visible');
         assert.equal(await selected.getAttribute('href'),hash);

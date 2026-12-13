@@ -49,15 +49,19 @@
       <div class="set">
         <fieldset class="channels">
           <legend class="sr">Choose what’s on the computer screen, then open the screen to explore</legend>
-          <label><input type="radio" name="channel" value="orbit" checked>Orbit</label>
+          <label><input type="radio" name="channel" value="orbit" checked>Home</label>
           <label><input type="radio" name="channel" value="lax">LAXDB</label>
           <label><input type="radio" name="channel" value="bread">Breadcrumb</label>
+          <label><input type="radio" name="channel" value="ghost">Ghost Hand</label>
+          <label><input type="radio" name="channel" value="monitor">Monitor Match</label>
         </fieldset>
         <div class="display">
           <img class="machine" src="assets/machine.webp" width="1440" height="1267" alt="An original ZV desktop computer with a curved display and mechanical keyboard." fetchpriority="high">
           <a class="orbit" href="#work" aria-label="Browse selected work"><img src="assets/orbit.webp" width="538" height="510" alt="Orange wireframe planet on the computer screen."></a>
-          <a class="lax" href="#laxdb" aria-label="View LAXDB project"><img src="assets/lax.webp" width="538" height="510" alt="LAXDB on the computer screen."></a>
-          <a class="bread" href="#breadcrumb" aria-label="View Breadcrumb project"><img src="assets/bread.webp" width="538" height="510" alt="Breadcrumb on the computer screen."></a>
+          <a class="lax" href="#laxdb" aria-label="View project: LAXDB"><img src="assets/lax.webp" width="538" height="510" alt="LAXDB on the computer screen."></a>
+          <a class="bread" href="#breadcrumb" aria-label="View project: Breadcrumb"><img src="assets/bread.webp" width="538" height="510" alt="Breadcrumb on the computer screen."></a>
+          <a class="ghost" href="#ghost-hand" aria-label="View project: Ghost Hand"><img src="assets/ghost.webp" width="538" height="510" alt="Ghost Hand on the computer screen."></a>
+          <a class="monitor" href="#monitor-match" aria-label="View project: Monitor Match"><img src="assets/monitor.webp" width="538" height="510" alt="Monitor Match on the computer screen."></a>
         </div>
       </div>
     </section>
@@ -94,6 +98,17 @@
             <a href="assets/breadcrumb.webp" aria-label="Open the full Breadcrumb screenshot"><img src="assets/breadcrumb-crop.webp" loading="lazy" width="780" height="1120" alt="Breadcrumb shopping list with cheddar, Greek yogurt and milk grouped under Dairy &amp; Eggs."></a>
           </figure>
         </article>
+        <section class="project-index" aria-labelledby="desktop-tools">
+          <h3 id="desktop-tools">Desktop tools</h3>
+          <article id="ghost-hand">
+            <div><h4>Ghost Hand</h4><p class="credit">Personal project · Python, MediaPipe and Windows</p></div>
+            <div class="index-copy"><p>I built a Windows tray app that turns camera-tracked hand gestures into cursor and media controls. Its live preview shows what the classifier sees, and a synthetic-hand mode makes it possible to test without hardware.</p><a href="https://github.com/zvanderburgt/ghost-hand">Ghost Hand on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          </article>
+          <article id="monitor-match">
+            <div><h4>Monitor Match</h4><p class="credit">Personal project · Python and WebSockets</p></div>
+            <div class="index-copy"><p>I built a tool that uses a phone camera to match two monitors to each other. It measures colour patches, applies a per-channel correction, then measures again. It’s for relative matching, not absolute colour calibration.</p><a href="https://github.com/zvanderburgt/monitor-match">Monitor Match on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          </article>
+        </section>
       </div>
     </section>
     <section class="experience wrap" id="experience" aria-labelledby="history">
@@ -133,13 +148,18 @@
   </main>
   <footer id="contact" aria-labelledby="reach">
     <div class="wrap">
-      <h2 id="reach">Get in touch<span aria-hidden="true">.</span></h2>
-      <p>I’m based in Elmira, Ontario, and open to full-stack roles in Waterloo Region or remotely.</p>
-      <address class="links">
-        <a href="mailto:zvanderburgt@gmail.com">zvanderburgt@gmail.com <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-        <a href="https://www.linkedin.com/in/zachary-vanderburgt">LinkedIn <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-        <a href="https://github.com/zvanderburgt">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
-      </address>
+      <div class="contact-layout">
+        <div>
+          <h2 id="reach">Get in touch<span aria-hidden="true">.</span></h2>
+          <p>I’m based in Elmira, Ontario, and open to full-stack roles in Waterloo Region or remotely.</p>
+          <address class="links">
+            <a href="mailto:zvanderburgt@gmail.com">zvanderburgt@gmail.com <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://www.linkedin.com/in/zachary-vanderburgt">LinkedIn <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://github.com/zvanderburgt">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </address>
+        </div>
+        <img class="portrait" src="assets/headshot.webp" width="480" height="600" loading="lazy" alt="Portrait of Zachary VanderBurgt">
+      </div>
       <div class="end"><span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Elmira, Ontario</span><a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a></div>
     </div>
   </footer>

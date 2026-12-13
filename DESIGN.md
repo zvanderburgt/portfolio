@@ -201,7 +201,7 @@ Project and contact links carry a `1px` underline offset by `.28em`. On fine-poi
 
 ### Computer and channel selector
 
-Keep the native radio group before the linked screen in keyboard order and below the machine visually. Orbit opens selected work; LAXDB and Breadcrumb each open their own project. Changing the channel swaps the lit image and link together. Leave the cabinet still. Without selector support, show Orbit and hide the switches.
+Keep the native radio group before the linked screen in keyboard order and below the machine visually. Home keeps the wireframe planet and opens selected work; LAXDB, Breadcrumb, Ghost Hand and Monitor Match open their own project. Changing the channel swaps the lit image and link together. Leave the cabinet still. Without selector support, show Home and hide the switches. Present the two desktop tools as compact source-linked rows below the featured projects. Give the portrait a quieter spot beside contact, not a second focal point in the hero.
 
 Give the focused key a `2px` persimmon outline offset by `1px`; restore native radios in forced colors. Keep screen focus flush with the glass. Reveal the image from `scaleY(.88)` and `.3` opacity over `220ms`. Skip this reveal for keyboard selection. Fine-pointer hover moves outgoing arrows up and right `2px`, the down arrow down `3px`, and scales screens or captures to `1.025` over `180ms`. Both timings use `cubic-bezier(.23,1,.32,1)`. Omit these effects under reduced motion.
 

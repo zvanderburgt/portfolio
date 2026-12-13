@@ -11,6 +11,7 @@ const expected = [
   'https://breadcrumbapp.netlify.app', 'https://github.com/zvanderburgt/breadcrumb',
   'https://github.com/zvanderburgt', 'https://www.linkedin.com/in/zachary-vanderburgt',
   'mailto:zvanderburgt@gmail.com',
+  'https://github.com/zvanderburgt/ghost-hand', 'https://github.com/zvanderburgt/monitor-match',
 ];
 
 (async () => {
@@ -61,14 +62,21 @@ const expected = [
       }
       for (const href of content.localLinks) await fs.access(new URL(href));
       for (const href of expected) assert.ok(content.externalLinks.includes(href), `missing ${href}`);
-      const channel = page.getByRole('radio', {name:'Orbit', exact:true});
+      const channel = page.getByRole('radio', { name: 'Home', exact: true });
+      assert.equal(await channel.isChecked(), true);
+      assert.equal(await page.getByRole('radio').count(), 5);
+      assert.equal(await page.locator('.display a:visible').getAttribute('href'), '#work');
       await channel.focus();
-      for (const href of ['#laxdb','#breadcrumb','#work']) {
+      for (const [label, href] of [['LAXDB', '#laxdb'], ['Breadcrumb', '#breadcrumb'], ['Ghost Hand', '#ghost-hand'], ['Monitor Match', '#monitor-match'], ['Home', '#work']]) {
         await page.keyboard.press('ArrowRight');
+        assert.equal(await page.getByRole('radio', { name: label, exact: true }).isChecked(), true);
         const target = page.locator('.display a:visible');
         assert.equal(await target.count(),1);
         assert.equal(await target.getAttribute('href'),href);
-        await target.click();
+        await page.keyboard.press('Tab');
+        assert.ok(await target.evaluate(el => document.activeElement === el && el.matches(':focus-visible')));
+        await page.keyboard.press('Enter');
+        await page.waitForURL(u => u.hash === href, { timeout: 3000 });
         assert.equal(new URL(page.url()).hash,href);
         await page.getByRole('radio',{checked:true}).focus();
       }
@@ -96,6 +104,9 @@ const expected = [
       const contact = page.locator('a[href="#contact"]').first();
       await contact.click();
       assert.equal(new URL(page.url()).hash, '#contact');
+      const portrait = page.getByRole('img', { name: 'Portrait of Zachary VanderBurgt' });
+      assert.equal(await portrait.evaluate(img => img.naturalWidth), 480);
+      assert.ok(await portrait.locator('xpath=ancestor::footer').count());
       const imageLink = page.locator('a[href="assets/breadcrumb.webp"]').first();
       await imageLink.click();
       assert.match(page.url(), /\/assets\/breadcrumb\.webp$/);
@@ -109,6 +120,7 @@ const expected = [
         await page.mouse.move(0, 0);
         await page.screenshot({ path: path.join(captures, `${name}.png`), animations: 'disabled' });
         await page.screenshot({ path: path.join(captures, `${name}-full.png`), animations: 'disabled', fullPage: true });
+        await page.locator('footer').screenshot({ path: path.join(captures, `${name}-contact.png`), animations: 'disabled' });
       }
       await page.close();
     }

@@ -13,15 +13,16 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zvanderburgt.netlify.app/">
   <meta property="og:image" content="https://zvanderburgt.netlify.app/assets/showcase.jpg">
-  <meta property="og:image:alt" content="Zachary VanderBurgt, full-stack software developer, alongside a retro computer displaying an orange ringed planet.">
+  <meta property="og:image:alt" content="Zachary VanderBurgt, full-stack software developer, alongside a retro computer displaying an amber pixel portrait of Zachary.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2076%2040%22%20fill%3D%22%23ff703c%22%3E%3Cpath%20d%3D%22M6%202h31l1%207-23%2021h23l2%208H0l1-8%2022-20H4zM39%202h10l5%2023L66%202h10L56%2038H46z%22/%3E%3C/svg%3E" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script src="channels.js" defer></script>
 </head>
 <body id="top">
-  <a class="skip" href="#work">Skip to selected work</a>
+  <a class="skip" href="#work">Skip to selected section</a>
   <svg aria-hidden="true" width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
     <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7"/></symbol>
@@ -30,7 +31,7 @@
   <header class="wrap">
     <a href="#top" class="logo" aria-label="Zachary VanderBurgt home"><svg aria-hidden="true" viewBox="0 0 76 40" fill="#ff703c"><path d="M6 2h31l1 7-23 21h23l2 8H0l1-8 22-20H4zM39 2h10l5 23L66 2h10L56 38H46z"/></svg></a>
     <nav aria-label="Portfolio">
-      <a href="#work">Work</a>
+      <a href="#selector">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </nav>
@@ -42,22 +43,22 @@
         <p class="role">Full-stack software developer</p>
         <p class="intro">I build tools for delivery drivers, pricing teams and lacrosse fans using C#/.NET, React, TypeScript and SQL Server.</p>
         <div class="links actions">
-          <a class="primary" href="#work">Explore the work <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          <a class="primary" href="#work"><span>About me</span> <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
           <a href="https://github.com/zvanderburgt">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
       </div>
       <div class="set">
-        <fieldset class="channels">
-          <legend class="sr">Choose what’s on the computer screen, then open the screen to explore</legend>
-          <label><input type="radio" name="channel" value="orbit" checked>Home</label>
-          <label><input type="radio" name="channel" value="lax">LAXDB</label>
-          <label><input type="radio" name="channel" value="bread">Breadcrumb</label>
-          <label><input type="radio" name="channel" value="ghost">Ghost Hand</label>
-          <label><input type="radio" name="channel" value="monitor">Monitor Match</label>
+        <fieldset class="channels" id="selector">
+          <legend class="sr">Choose a section to display below the computer</legend>
+          <label><input type="radio" name="channel" value="about" checked aria-controls="about"><svg class="icon" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2"/></svg>About me</label>
+          <label><input type="radio" name="channel" value="lax" aria-controls="laxdb"><svg class="icon" aria-hidden="true"><path d="M21 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM3 5h3M2 11h2M3 17h3M11 21h5"/></svg>LAXDB</label>
+          <label><input type="radio" name="channel" value="bread" aria-controls="breadcrumb"><svg class="icon" aria-hidden="true"><path d="M5 20V12C0 10 2 4 7 4h10c5 0 7 6 2 8v8ZM9 11v1m6-1v1M10 15q2 2 4 0"/></svg>Breadcrumb</label>
+          <label><input type="radio" name="channel" value="ghost" aria-controls="ghost-hand"><svg class="icon" aria-hidden="true"><path d="M7 12V5a1.5 1.5 0 0 1 3 0v5-7a1.5 1.5 0 0 1 3 0v7-5a1.5 1.5 0 0 1 3 0v6-3a1.5 1.5 0 0 1 3 0v7a7 7 0 0 1-13 3l-3-6q0-3 3-1l1 1"/></svg>Ghost Hand</label>
+          <label><input type="radio" name="channel" value="monitor" aria-controls="monitor-match"><svg class="icon" aria-hidden="true"><path d="M2 5h9v12H2ZM13 5h9v12h-9ZM5 20h3m8 0h3"/></svg>Monitor Match</label>
         </fieldset>
         <div class="display">
           <img class="machine" src="assets/machine.webp" width="1440" height="1267" alt="An original ZV desktop computer with a curved display and mechanical keyboard." fetchpriority="high">
-          <a class="orbit" href="#work" aria-label="Browse selected work"><img src="assets/orbit.webp" width="538" height="510" alt="Orange wireframe planet on the computer screen."></a>
+          <a class="about" href="#work" aria-label="Read about Zachary"><img src="assets/pixel-zach.webp" width="640" height="640" alt="Amber pixel portrait of Zachary VanderBurgt."></a>
           <a class="lax" href="#laxdb" aria-label="View project: LAXDB"><img src="assets/lax.webp" width="538" height="510" alt="LAXDB on the computer screen."></a>
           <a class="bread" href="#breadcrumb" aria-label="View project: Breadcrumb"><img src="assets/bread.webp" width="538" height="510" alt="Breadcrumb on the computer screen."></a>
           <a class="ghost" href="#ghost-hand" aria-label="View project: Ghost Hand"><img src="assets/ghost.webp" width="538" height="510" alt="Ghost Hand on the computer screen."></a>
@@ -65,12 +66,21 @@
         </div>
       </div>
     </section>
-    <section class="paper" id="work" tabindex="-1" aria-labelledby="projects">
+    <section class="paper" id="work" tabindex="-1" aria-label="Selected section">
       <div class="wrap">
-        <div class="heading"><h2 id="projects">Selected work</h2><span class="slots" aria-hidden="true"></span></div>
+        <article id="about" class="bio">
+          <div class="heading"><h2>About me</h2><span class="slots" aria-hidden="true"></span></div>
+          <div class="bio-copy">
+            <p>I’m Zachary, a full-stack developer based in Elmira, Ontario.</p>
+            <div>
+              <p>I got my start in data quality at Gerrie Electric Wholesale. These days I work on both sides of the screen, from the forms drivers use on the road to the SQL queries behind a price update.</p>
+              <p>Outside work, I build things I’d like to use myself. Two of my favourites are a way to follow a lacrosse player’s entire career and a grocery list that remembers which aisle I visit first.</p>
+            </div>
+          </div>
+        </article>
         <article class="product sport" id="laxdb">
           <div class="copy">
-            <h3>LAXDB</h3>
+            <h2>LAXDB</h2>
             <p class="credit">Personal project · React, TypeScript, Postgres and Supabase</p>
             <p>A player’s college, summer and pro stats can live on three different sites. I built LAXDB to bring them together in one career view for <strong>25,000+ players.</strong></p>
             <p>The tricky part? A missing stat and a zero tell different stories. If a league doesn’t publish a number, I leave a gap.</p>
@@ -87,7 +97,7 @@
         </article>
         <article class="product shopping" id="breadcrumb">
           <div class="copy">
-            <h3>Breadcrumb</h3>
+            <h2>Breadcrumb</h2>
             <p class="credit">Personal project · Offline-first grocery list</p>
             <p>Every time you check off groceries, Breadcrumb learns the route you walk through the store. Your next list follows it.</p>
             <p>Clearing the whole list at checkout shouldn’t teach the app a new route. I gave bulk check-offs less weight.</p>
@@ -98,17 +108,27 @@
             <a href="assets/breadcrumb.webp" aria-label="Open the full Breadcrumb screenshot"><img src="assets/breadcrumb-crop.webp" loading="lazy" width="780" height="1120" alt="Breadcrumb shopping list with cheddar, Greek yogurt and milk grouped under Dairy &amp; Eggs."></a>
           </figure>
         </article>
-        <section class="project-index" aria-labelledby="desktop-tools">
-          <h3 id="desktop-tools">Desktop tools</h3>
-          <article id="ghost-hand">
-            <div><h4>Ghost Hand</h4><p class="credit">Personal project · Python, MediaPipe and Windows</p></div>
-            <div class="index-copy"><p>I built a Windows tray app that turns camera-tracked hand gestures into cursor and media controls. Its live preview shows what the classifier sees, and a synthetic-hand mode makes it possible to test without hardware.</p><a href="https://github.com/zvanderburgt/ghost-hand">Ghost Hand on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-          </article>
-          <article id="monitor-match">
-            <div><h4>Monitor Match</h4><p class="credit">Personal project · Python and WebSockets</p></div>
-            <div class="index-copy"><p>I built a tool that uses a phone camera to match two monitors to each other. It measures colour patches, applies a per-channel correction, then measures again. It’s for relative matching, not absolute colour calibration.</p><a href="https://github.com/zvanderburgt/monitor-match">Monitor Match on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-          </article>
-        </section>
+        <article class="product tool" id="ghost-hand">
+          <div class="copy">
+            <h2>Ghost Hand</h2>
+            <p class="credit">Personal project · Python, MediaPipe and Windows</p>
+            <p>I built a Windows tray app that turns hand gestures into cursor movements and media controls. A live preview shows how the app interprets each gesture.</p>
+            <p>To test the controls without a camera, I added a synthetic hand that feeds the same tracking data into the classifier.</p>
+            <div class="links"><a href="https://github.com/zvanderburgt/ghost-hand">Ghost Hand on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          </div>
+          <figure><img src="assets/ghost.webp" width="538" height="510" alt="Illustration of the hand landmarks used for gesture tracking."></figure>
+        </article>
+        <article class="product tool" id="monitor-match">
+          <div class="copy">
+            <h2>Monitor Match</h2>
+            <p class="credit">Personal project · Python and WebSockets</p>
+            <p>Two monitors can show the same image in noticeably different colours. I built Monitor Match to bring them closer together using a phone camera.</p>
+            <p>It measures colour patches, adjusts each colour channel and measures again. The goal is consistency between screens, so you still need a calibrated reference for colour-critical work.</p>
+            <div class="links"><a href="https://github.com/zvanderburgt/monitor-match">Monitor Match on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          </div>
+          <figure><img src="assets/monitor.webp" width="538" height="510" alt="Two monitors displaying colour patches."></figure>
+        </article>
+        <a class="return" href="#selector">Choose another section ↑</a>
       </div>
     </section>
     <section class="experience wrap" id="experience" aria-labelledby="history">
@@ -158,7 +178,7 @@
             <a href="https://github.com/zvanderburgt">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
           </address>
         </div>
-        <img class="portrait" src="assets/headshot.webp" width="480" height="600" loading="lazy" alt="Portrait of Zachary VanderBurgt">
+        <img class="portrait" src="assets/zach-studio.webp" width="720" height="900" loading="lazy" alt="Portrait of Zachary VanderBurgt">
       </div>
       <div class="end"><span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Elmira, Ontario</span><a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a></div>
     </div>

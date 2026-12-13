@@ -62,12 +62,12 @@ const expected = [
       }
       for (const href of content.localLinks) await fs.access(new URL(href));
       for (const href of expected) assert.ok(content.externalLinks.includes(href), `missing ${href}`);
-      const channel = page.getByRole('radio', { name: 'Home', exact: true });
+      const channel = page.getByRole('radio', { name: 'About me', exact: true });
       assert.equal(await channel.isChecked(), true);
       assert.equal(await page.getByRole('radio').count(), 5);
       assert.equal(await page.locator('.display a:visible').getAttribute('href'), '#work');
       await channel.focus();
-      for (const [label, href] of [['LAXDB', '#laxdb'], ['Breadcrumb', '#breadcrumb'], ['Ghost Hand', '#ghost-hand'], ['Monitor Match', '#monitor-match'], ['Home', '#work']]) {
+      for (const [label, href] of [['LAXDB', '#laxdb'], ['Breadcrumb', '#breadcrumb'], ['Ghost Hand', '#ghost-hand'], ['Monitor Match', '#monitor-match'], ['About me', '#work']]) {
         await page.keyboard.press('ArrowRight');
         assert.equal(await page.getByRole('radio', { name: label, exact: true }).isChecked(), true);
         const target = page.locator('.display a:visible');
@@ -82,7 +82,7 @@ const expected = [
       }
       await page.goto('about:blank');
       await page.goto(url);
-      const primary = page.getByRole('link', { name: /explore the work/i });
+      const primary = page.getByRole('link', { name: /about me/i });
       assert.equal(await primary.getAttribute('href'), '#work');
       const skip = page.getByRole('link', { name: /skip/i });
       await page.keyboard.press('Tab');
@@ -104,8 +104,8 @@ const expected = [
       const contact = page.locator('a[href="#contact"]').first();
       await contact.click();
       assert.equal(new URL(page.url()).hash, '#contact');
-      const portrait = page.getByRole('img', { name: 'Portrait of Zachary VanderBurgt' });
-      assert.equal(await portrait.evaluate(img => img.naturalWidth), 480);
+      const portrait = page.getByRole('img', { name: 'Portrait of Zachary VanderBurgt', exact: true });
+      assert.equal(await portrait.evaluate(img => img.naturalWidth), 720);
       assert.ok(await portrait.locator('xpath=ancestor::footer').count());
       const imageLink = page.locator('a[href="assets/breadcrumb.webp"]').first();
       await imageLink.click();

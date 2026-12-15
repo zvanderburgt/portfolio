@@ -11,7 +11,6 @@ const expected = [
   'https://breadcrumbapp.netlify.app', 'https://github.com/zvanderburgt/breadcrumb',
   'https://github.com/zvanderburgt', 'https://www.linkedin.com/in/zachary-vanderburgt',
   'mailto:zvanderburgt@gmail.com',
-  'https://github.com/zvanderburgt/ghost-hand', 'https://github.com/zvanderburgt/monitor-match',
 ];
 
 (async () => {
@@ -64,10 +63,10 @@ const expected = [
       for (const href of expected) assert.ok(content.externalLinks.includes(href), `missing ${href}`);
       const channel = page.getByRole('radio', { name: 'About me', exact: true });
       assert.equal(await channel.isChecked(), true);
-      assert.equal(await page.getByRole('radio').count(), 5);
+      assert.equal(await page.getByRole('radio').count(), 3);
       assert.equal(await page.locator('.display a:visible').getAttribute('href'), '#work');
       await channel.focus();
-      for (const [label, href] of [['LAXDB', '#laxdb'], ['Breadcrumb', '#breadcrumb'], ['Ghost Hand', '#ghost-hand'], ['Monitor Match', '#monitor-match'], ['About me', '#work']]) {
+      for (const [label, href] of [['LAXDB', '#laxdb'], ['Breadcrumb', '#breadcrumb'], ['About me', '#work']]) {
         await page.keyboard.press('ArrowRight');
         assert.equal(await page.getByRole('radio', { name: label, exact: true }).isChecked(), true);
         const target = page.locator('.display a:visible');

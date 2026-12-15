@@ -8,7 +8,6 @@ function select(channel) {
   for (const input of channels) {
     document.getElementById(input.getAttribute('aria-controls')).hidden = input !== channel;
   }
-  document.querySelectorAll('.product[hidden] video').forEach(video => video.pause());
   experience.hidden = channel.value !== 'about';
   const name = channel.labels[0].textContent;
   action.textContent = experience.hidden ? 'View ' + name : name;

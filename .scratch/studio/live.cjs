@@ -24,7 +24,7 @@ const url = process.argv[2] ? pathToFileURL(resolve(process.argv[2], 'index.html
       });
       assert.equal(measurement.width,width);assert.ok(measurement.fonts>=1);assert.ok(measurement.ratios.every(n=>n>=4.5));
       const press=width===390?'tap':'click';
-      for (const [label,hash] of [['LAXDB','#laxdb'],['Breadcrumb','#breadcrumb'],['Ghost Hand','#ghost-hand'],['Monitor Match','#monitor-match'],['About me','#work']]) {
+      for (const [label,hash] of [['LAXDB','#laxdb'],['Breadcrumb','#breadcrumb'],['About me','#work']]) {
         await page.locator('.channels label').filter({hasText:label})[press]();
         const selected=page.locator('.display a:visible');
         assert.equal(await selected.getAttribute('href'),hash);

@@ -23,13 +23,7 @@ function syncTarget() {
   }
 }
 
-selector.addEventListener('change', event => {
-  select(event.target);
-  // Keep the keys within reach while revealing the new section.
-  if (selector.getBoundingClientRect().top > innerHeight * .3) {
-    selector.scrollIntoView();
-  }
-});
+selector.addEventListener('change', event => select(event.target));
 window.addEventListener('hashchange', syncTarget);
 document.querySelector('nav a[href="#experience"]').addEventListener('click', () => select(channels[0]));
 select(selector.querySelector(':checked'));
